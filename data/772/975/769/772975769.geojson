@@ -64,7 +64,8 @@
       102087579,
       1159157271,
       1159157307,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:concordances": {
@@ -87,6 +88,7 @@
         "county_id": 102087579,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "venue_id": 772975769,
         "wing_id": 1159157307
@@ -94,7 +96,7 @@
     ],
     "wof:id": 772975769,
     "wof:label": "Thiebaud, Wayne 18th Street Downgrade",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798566243,
     "wof:name": "18th Street Downgrade",
     "wof:parent_id": 1159396267,
     "wof:placetype": "venue",
@@ -117,5 +119,5 @@
     -122.38463759422302,
     37.61854863958244
   ],
-  "geometry": {"coordinates":[-122.38463759422302,37.61854863958244],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384638,37.618549]}
 }

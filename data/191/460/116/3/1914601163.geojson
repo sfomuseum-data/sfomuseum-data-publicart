@@ -114,7 +114,7 @@
     ],
     "wof:id": 1914601163,
     "wof:label": "Acconci, Vito Light Beams for the Sky of A Transfer Corridor",
-    "wof:lastmodified": 1762373849,
+    "wof:lastmodified": 1798566243,
     "wof:name": "Light Beams for the Sky of A Transfer Corridor",
     "wof:parent_id": 1914601135,
     "wof:placetype": "venue",
@@ -123,6 +123,7 @@
     ],
     "wof:repo": "sfomuseum-data-publicart",
     "wof:superseded_by": [
+      1947304227,
       1947305617
     ],
     "wof:supersedes": [

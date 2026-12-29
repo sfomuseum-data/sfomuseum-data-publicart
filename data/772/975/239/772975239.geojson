@@ -63,7 +63,8 @@
       102087579,
       1159157271,
       1159157317,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:concordances": {
@@ -86,6 +87,7 @@
         "county_id": 102087579,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "venue_id": 772975239,
         "wing_id": 1159157317
@@ -93,7 +95,7 @@
     ],
     "wof:id": 772975239,
     "wof:label": "Flight Patterns",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798566243,
     "wof:name": "Flight Patterns",
     "wof:parent_id": 1159157319,
     "wof:placetype": "venue",
@@ -116,5 +118,5 @@
     -122.38428890705107,
     37.61546371953609
   ],
-  "geometry": {"coordinates":[-122.38428890705107,37.61546371953609],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384289,37.615464]}
 }

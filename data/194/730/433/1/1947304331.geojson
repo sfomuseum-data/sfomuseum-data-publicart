@@ -14,7 +14,7 @@
     "millsfield:wayfinding_detail": "B",
     "millsfield:wayfinding_kind": "HMT1",
     "millsfield:waypoint_id": [],
-    "mz:is_current": 1,
+    "mz:is_current": 0,
     "sfac:accession_id": "2018.63",
     "sfo:level": 2,
     "sfomuseum:artist_dates": "b. 1962",
@@ -76,7 +76,7 @@
     ],
     "wof:id": 1947304331,
     "wof:label": "Orion",
-    "wof:lastmodified": 1733525209,
+    "wof:lastmodified": 1798566243,
     "wof:name": "Orion",
     "wof:parent_id": 1947304261,
     "wof:placetype": "venue",
@@ -97,5 +97,5 @@
     -122.38599386051912,
     37.61076159654855
   ],
-  "geometry": {"coordinates":[-122.38599386051912,37.61076159654855],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.385994,37.610762]}
 }

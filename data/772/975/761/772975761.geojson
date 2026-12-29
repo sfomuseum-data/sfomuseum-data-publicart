@@ -61,7 +61,8 @@
       102087579,
       1159157271,
       1159396121,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:concordances": {
@@ -83,6 +84,7 @@
         "county_id": 102087579,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "venue_id": 772975761,
         "wing_id": 1159396121
@@ -90,7 +92,7 @@
     ],
     "wof:id": 772975761,
     "wof:label": "Tchakalian, Sam Hitwood",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798566243,
     "wof:name": "Hitwood",
     "wof:parent_id": 1159396121,
     "wof:placetype": "venue",
@@ -113,5 +115,5 @@
     -122.384241,
     37.617775
   ],
-  "geometry": {"coordinates":[-122.384241,37.617775],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384241,37.617775]}
 }

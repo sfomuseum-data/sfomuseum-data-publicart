@@ -63,7 +63,8 @@
       102087579,
       1159157271,
       1159157307,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:concordances": {
@@ -86,6 +87,7 @@
         "county_id": 102087579,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "venue_id": 772974723,
         "wing_id": 1159157307
@@ -93,7 +95,7 @@
     ],
     "wof:id": 772974723,
     "wof:label": "De Feo, Jay Loop Series #4: Masquerade in Black",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798566243,
     "wof:name": "Loop Series #4: Masquerade in Black",
     "wof:parent_id": 1159396267,
     "wof:placetype": "venue",
@@ -116,5 +118,5 @@
     -122.38459467887878,
     37.61896505149201
   ],
-  "geometry": {"coordinates":[-122.38459467887878,37.61896505149201],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384595,37.618965]}
 }

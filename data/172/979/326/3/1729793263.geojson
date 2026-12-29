@@ -1,5 +1,5 @@
 {
-  "id": 1495165715,
+  "id": 1729793263,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-11-05",
@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.393660,37.613428,-122.393660,37.613428",
-    "geom:latitude": 37.613428111005,
-    "geom:longitude": -122.39365961326135,
+    "geom:latitude": 37.613428,
+    "geom:longitude": -122.39366,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "ATR",
     "millsfield:wayfinding_kind": "GHH",
@@ -59,7 +59,7 @@
     },
     "wof:country": "US",
     "wof:created": 1571259885,
-    "wof:geomhash": "16fa89068384e89b2acedc2c5aa33dec",
+    "wof:geomhash": "a0ff3466d61de743b6617a9986392a77",
     "wof:hierarchy": [
       {
         "arcade_id": 1729791967,
@@ -84,7 +84,7 @@
     ],
     "wof:id": 1729793263,
     "wof:label": "We Will Walk Right Up To The Sun",
-    "wof:lastmodified": 1731966414,
+    "wof:lastmodified": 1798580291,
     "wof:name": "We Will Walk Right Up To The Sun",
     "wof:parent_id": 1729791967,
     "wof:placetype": "venue",
@@ -101,10 +101,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.39365961326135,
-    37.613428111005,
-    -122.39365961326135,
-    37.613428111005
+    -122.39366,
+    37.613428,
+    -122.39366,
+    37.613428
   ],
-  "geometry": {"coordinates":[-122.39365961326135,37.613428111005],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.39366,37.613428]}
 }
