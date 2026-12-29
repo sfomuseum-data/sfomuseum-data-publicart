@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389112,37.615489,-122.389112,37.615489",
-    "geom:latitude": 37.6154892152676,
-    "geom:longitude": -122.38911151885985,
+    "geom:latitude": 37.615489,
+    "geom:longitude": -122.389112,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -77,7 +77,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387368,
-    "wof:geomhash": "69da29e3641c254bf08d841c6e2d5b72",
+    "wof:geomhash": "16a9339964efa3cfb6aebe298b496ab0",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -96,7 +96,7 @@
     ],
     "wof:id": 772975225,
     "wof:label": "Kang, Ik-Joong Gateway",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Gateway",
     "wof:parent_id": 1159157335,
     "wof:placetype": "venue",
@@ -114,10 +114,10 @@
     ]
   },
   "bbox": [
-    -122.38911151885985,
-    37.6154892152676,
-    -122.38911151885985,
-    37.6154892152676
+    -122.389112,
+    37.615489,
+    -122.389112,
+    37.615489
   ],
   "geometry": {"type":"Point","coordinates":[-122.389112,37.615489]}
 }

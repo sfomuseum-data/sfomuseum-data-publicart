@@ -1,5 +1,5 @@
 {
-  "id": 1477874001,
+  "id": 1745903917,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903917,
     "wof:label": "Katano, Marc Torso",
-    "wof:lastmodified": 1720822018,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Torso",
     "wof:parent_id": 1763588165,
     "wof:placetype": "venue",
@@ -138,5 +138,5 @@
     -122.3837,
     37.616239
   ],
-  "geometry": {"coordinates":[-122.3837,37.616239],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.3837,37.616239]}
 }

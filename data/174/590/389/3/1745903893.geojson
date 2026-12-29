@@ -1,5 +1,5 @@
 {
-  "id": 1495165717,
+  "id": 1745903893,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384646,37.612647,-122.384646,37.612647",
-    "geom:latitude": 37.61264662839368,
-    "geom:longitude": -122.3846462711581,
+    "geom:latitude": 37.612647,
+    "geom:longitude": -122.384646,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "B",
     "millsfield:wayfinding_kind": "HMT1",
@@ -61,7 +61,7 @@
     },
     "wof:country": "US",
     "wof:created": 1571259886,
-    "wof:geomhash": "e484902da660e891afb90a9648c96e4b",
+    "wof:geomhash": "1c5fa184f52709e6b3c4415f47366c10",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -90,7 +90,7 @@
     ],
     "wof:id": 1745903893,
     "wof:label": "Number 69S",
-    "wof:lastmodified": 1720821930,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Number 69S",
     "wof:parent_id": 1763588177,
     "wof:placetype": "venue",
@@ -107,10 +107,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.3846462711581,
-    37.61264662839368,
-    -122.3846462711581,
-    37.61264662839368
+    -122.384646,
+    37.612647,
+    -122.384646,
+    37.612647
   ],
-  "geometry": {"coordinates":[-122.3846462711581,37.61264662839368],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384646,37.612647]}
 }

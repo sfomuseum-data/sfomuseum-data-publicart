@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.382776,37.615009,-122.382776,37.615009",
-    "geom:latitude": 37.61500904418947,
-    "geom:longitude": -122.38277614116669,
+    "geom:latitude": 37.615009,
+    "geom:longitude": -122.382776,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -71,7 +71,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387373,
-    "wof:geomhash": "2b7ab8f1bf512e443d8c86174df34d3a",
+    "wof:geomhash": "df84d40feddf364daf9d8ea6965283ce",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -90,7 +90,7 @@
     ],
     "wof:id": 772975381,
     "wof:label": "Noguchi, Isamu Figure",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Figure",
     "wof:parent_id": 1159157323,
     "wof:placetype": "venue",
@@ -108,10 +108,10 @@
     ]
   },
   "bbox": [
-    -122.38277614116669,
-    37.61500904418947,
-    -122.38277614116669,
-    37.61500904418947
+    -122.382776,
+    37.615009,
+    -122.382776,
+    37.615009
   ],
   "geometry": {"type":"Point","coordinates":[-122.382776,37.615009]}
 }

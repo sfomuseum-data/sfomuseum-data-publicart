@@ -1,5 +1,5 @@
 {
-  "id": 1477873947,
+  "id": 1729793111,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,10 +14,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3343,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/every-beating-second",
-    "geom:area": 3.791676795509834e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.382768,37.617182,-122.382762,37.617188",
-    "geom:latitude": 37.617185000000006,
+    "geom:latitude": 37.617185,
     "geom:longitude": -122.382765,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -31,7 +31,7 @@
     "sfac:id": "63daabb62278559f8a0643be882c5dff",
     "sfac:location": "",
     "sfac:location_description": "Airport : Terminal 2 : Recomposure Area : Post-security",
-    "sfac:medium": "POWDER-COATED STEEL, COLORED FIBER, COMPUTER-PROGRAMMED \nAIRFLOW \u0026 COLORED LIGHT",
+    "sfac:medium": "POWDER-COATED STEEL, COLORED FIBER, COMPUTER-PROGRAMMED \nAIRFLOW & COLORED LIGHT",
     "sfac:revision": "2-bad2f69638b05fe571d37c3eef70cca7",
     "sfac:source": "San Francisco Arts Commission",
     "sfac:title": "Untitled [T-2 interior]",
@@ -81,7 +81,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387357,
-    "wof:geomhash": "8c31a8354f1812c863702bdea92d4bfc",
+    "wof:geomhash": "c1ce8bb62f643905cfd41f819db12579",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -110,7 +110,7 @@
     ],
     "wof:id": 1729793111,
     "wof:label": "Echelman, Janet Every Beating Second ",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Every Beating Second ",
     "wof:parent_id": 1729792391,
     "wof:placetype": "venue",
@@ -130,10 +130,10 @@
     ]
   },
   "bbox": [
-    -122.382768452,
-    37.617182254,
-    -122.38276154800002,
-    37.61718774600001
+    -122.382768,
+    37.617182,
+    -122.382762,
+    37.617188
   ],
-  "geometry": {"coordinates":[[[-122.38276154800002,37.61718774600001],[-122.382768452,37.61718774600001],[-122.382768452,37.617182254],[-122.38276154800002,37.617182254],[-122.38276154800002,37.61718774600001]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.382762,37.617188],[-122.382768,37.617188],[-122.382768,37.617182],[-122.382762,37.617182],[-122.382762,37.617188]]]}
 }

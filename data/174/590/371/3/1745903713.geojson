@@ -1,5 +1,5 @@
 {
-  "id": 1477873951,
+  "id": 1745903713,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903713,
     "wof:label": "Beasley, Bruce The Hesperides",
-    "wof:lastmodified": 1720821809,
+    "wof:lastmodified": 1798585423,
     "wof:name": "The Hesperides",
     "wof:parent_id": 1763588365,
     "wof:placetype": "venue",
@@ -138,5 +138,5 @@
     -122.385074,
     37.617957
   ],
-  "geometry": {"coordinates":[-122.385074,37.617957],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.385074,37.617957]}
 }

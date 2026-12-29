@@ -1,5 +1,5 @@
 {
-  "id": 1477873957,
+  "id": 1745903869,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903869,
     "wof:label": "deForest, Roy Homage to Zane Grey",
-    "wof:lastmodified": 1720821972,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Homage to Zane Grey",
     "wof:parent_id": 1763588125,
     "wof:placetype": "venue",
@@ -138,5 +138,5 @@
     -122.381506,
     37.617233
   ],
-  "geometry": {"coordinates":[-122.381506,37.617233],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.381506,37.617233]}
 }

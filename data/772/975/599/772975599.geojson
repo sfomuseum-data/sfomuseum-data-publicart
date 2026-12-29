@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.386247,37.618277,-122.386247,37.618277",
-    "geom:latitude": 37.61827669585204,
-    "geom:longitude": -122.38624691963196,
+    "geom:latitude": 37.618277,
+    "geom:longitude": -122.386247,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387380,
-    "wof:geomhash": "72e1c61c4b5a2938a4d0524423ceec7d",
+    "wof:geomhash": "88b9d83387624044b39dbec79b9fc869",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -95,7 +95,7 @@
     ],
     "wof:id": 772975599,
     "wof:label": "Rivera, Gustavo Azul, Azul y Hacer",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Azul, Azul y Hacer",
     "wof:parent_id": 1159157309,
     "wof:placetype": "venue",
@@ -113,10 +113,10 @@
     ]
   },
   "bbox": [
-    -122.38624691963196,
-    37.61827669585204,
-    -122.38624691963196,
-    37.61827669585204
+    -122.386247,
+    37.618277,
+    -122.386247,
+    37.618277
   ],
   "geometry": {"type":"Point","coordinates":[-122.386247,37.618277]}
 }

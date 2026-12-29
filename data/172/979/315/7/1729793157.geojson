@@ -1,5 +1,5 @@
 {
-  "id": 1477874053,
+  "id": 1729793157,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,10 +14,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3312,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/butterfly-wall",
-    "geom:area": 3.79167682672824e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.381674,37.617785,-122.381668,37.617791",
-    "geom:latitude": 37.61778800000002,
+    "geom:latitude": 37.617788,
     "geom:longitude": -122.38167100000001,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387387,
-    "wof:geomhash": "76664f2d631173092971ea633399ec25",
+    "wof:geomhash": "a888a566277c411b05e57802d8891caa",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793157,
     "wof:label": "Sowers, Charles Butterfly Wall",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Butterfly Wall",
     "wof:parent_id": 1729792391,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.38167445200003,
-    37.61778525400001,
-    -122.381667548,
-    37.617790746000026
+    -122.381674,
+    37.617785,
+    -122.381668,
+    37.617791
   ],
-  "geometry": {"coordinates":[[[-122.381667548,37.617790746000026],[-122.38167445200003,37.617790746000026],[-122.38167445200003,37.61778525400001],[-122.381667548,37.61778525400001],[-122.381667548,37.617790746000026]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.381668,37.617791],[-122.381674,37.617791],[-122.381674,37.617785],[-122.381668,37.617785],[-122.381668,37.617791]]]}
 }

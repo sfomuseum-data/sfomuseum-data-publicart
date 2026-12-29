@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389973,37.611724,-122.389973,37.611724",
-    "geom:latitude": 37.61172425091747,
-    "geom:longitude": -122.38997250795366,
+    "geom:latitude": 37.611724,
+    "geom:longitude": -122.389973,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387371,
-    "wof:geomhash": "f6b452b7a55d05333e9d0ab9942187c9",
+    "wof:geomhash": "e0fd97c6449756eeb15a25261ef603bf",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -95,7 +95,7 @@
     ],
     "wof:id": 772975309,
     "wof:label": "Sultan, Larry and Mike Mandel Waiting",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Waiting",
     "wof:parent_id": 1159157339,
     "wof:placetype": "venue",
@@ -113,10 +113,10 @@
     ]
   },
   "bbox": [
-    -122.38997250795366,
-    37.61172425091747,
-    -122.38997250795366,
-    37.61172425091747
+    -122.389973,
+    37.611724,
+    -122.389973,
+    37.611724
   ],
   "geometry": {"type":"Point","coordinates":[-122.389973,37.611724]}
 }

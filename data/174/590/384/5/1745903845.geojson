@@ -1,5 +1,5 @@
 {
-  "id": 1477873981,
+  "id": 1745903845,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -115,7 +115,7 @@
     ],
     "wof:id": 1745903845,
     "wof:label": "Eversley, Fred Untitled",
-    "wof:lastmodified": 1720821970,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Untitled",
     "wof:parent_id": 1763588125,
     "wof:placetype": "venue",
@@ -140,5 +140,5 @@
     -122.383244,
     37.616191
   ],
-  "geometry": {"coordinates":[-122.383244,37.616191],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.383244,37.616191]}
 }

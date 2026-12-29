@@ -1,5 +1,5 @@
 {
-  "id": 1477874019,
+  "id": 1745903929,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -111,7 +111,7 @@
     ],
     "wof:id": 1745903929,
     "wof:label": "Hedrick, Wally 17 December 1903",
-    "wof:lastmodified": 1720822016,
+    "wof:lastmodified": 1798585423,
     "wof:name": "17 December 1903",
     "wof:parent_id": 1763588165,
     "wof:placetype": "venue",
@@ -136,5 +136,5 @@
     -122.384704,
     37.617694
   ],
-  "geometry": {"coordinates":[-122.384704,37.617694],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384704,37.617694]}
 }

@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.391965,37.617988,-122.391965,37.617988",
-    "geom:latitude": 37.61798775454864,
-    "geom:longitude": -122.39196538925171,
+    "geom:latitude": 37.617988,
+    "geom:longitude": -122.391965,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387380,
-    "wof:geomhash": "f59bfe7ac8a3ab6bdc3c348c96b62548",
+    "wof:geomhash": "62f404249a176a100b2a68e8381d3d01",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -95,7 +95,7 @@
     ],
     "wof:id": 772975617,
     "wof:label": "Rojas, Claire Blue Deer",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Blue Deer",
     "wof:parent_id": 1159157337,
     "wof:placetype": "venue",
@@ -113,10 +113,10 @@
     ]
   },
   "bbox": [
-    -122.39196538925171,
-    37.61798775454864,
-    -122.39196538925171,
-    37.61798775454864
+    -122.391965,
+    37.617988,
+    -122.391965,
+    37.617988
   ],
   "geometry": {"type":"Point","coordinates":[-122.391965,37.617988]}
 }

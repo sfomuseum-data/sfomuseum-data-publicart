@@ -1,5 +1,5 @@
 {
-  "id": 1477874037,
+  "id": 1745903757,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903757,
     "wof:label": "Ramirez, Robert Urns",
-    "wof:lastmodified": 1720821965,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Urns",
     "wof:parent_id": 1763588125,
     "wof:placetype": "venue",
@@ -138,5 +138,5 @@
     -122.381498,
     37.617993
   ],
-  "geometry": {"coordinates":[-122.381498,37.617993],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.381498,37.617993]}
 }

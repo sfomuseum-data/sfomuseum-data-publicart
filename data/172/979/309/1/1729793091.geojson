@@ -1,5 +1,5 @@
 {
-  "id": 1477873923,
+  "id": 1729793091,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-05-25",
@@ -10,7 +10,7 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 21548,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/voyage",
-    "geom:area": 3.791676787483543e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384115,37.615733,-122.384109,37.615739",
     "geom:latitude": 37.615736,
@@ -60,7 +60,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1523296714,
-    "wof:geomhash": "4c79870852578c11c9300652d1d8ee6f",
+    "wof:geomhash": "7446125f50cf671cd9c4a39864be0deb",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -89,7 +89,7 @@
     ],
     "wof:id": 1729793091,
     "wof:label": "Voyage",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Voyage",
     "wof:parent_id": 1729792433,
     "wof:placetype": "venue",
@@ -106,10 +106,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.384115452,
-    37.61573325400002,
-    -122.38410854799997,
-    37.61573874599998
+    -122.384115,
+    37.615733,
+    -122.384109,
+    37.615739
   ],
-  "geometry": {"coordinates":[[[-122.38410854799997,37.61573874599998],[-122.384115452,37.61573874599998],[-122.384115452,37.61573325400002],[-122.38410854799997,37.61573325400002],[-122.38410854799997,37.61573874599998]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.384109,37.615739],[-122.384115,37.615739],[-122.384115,37.615733],[-122.384109,37.615733],[-122.384109,37.615739]]]}
 }

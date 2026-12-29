@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.388897,37.615659,-122.388897,37.615659",
-    "geom:latitude": 37.61565918658764,
-    "geom:longitude": -122.38889694213867,
+    "geom:latitude": 37.615659,
+    "geom:longitude": -122.388897,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -77,7 +77,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387337,
-    "wof:geomhash": "330a0a1023fe2daa2da4d3439f94e5ca",
+    "wof:geomhash": "2e33e9a61de1775310c9db0b1a94c101",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -96,7 +96,7 @@
     ],
     "wof:id": 772974347,
     "wof:label": "Acconci, Vito Light Beams for the Sky of A Transfer Corridor",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Light Beams for the Sky of A Transfer Corridor",
     "wof:parent_id": 1159157335,
     "wof:placetype": "venue",
@@ -114,10 +114,10 @@
     ]
   },
   "bbox": [
-    -122.38889694213867,
-    37.61565918658764,
-    -122.38889694213867,
-    37.61565918658764
+    -122.388897,
+    37.615659,
+    -122.388897,
+    37.615659
   ],
   "geometry": {"type":"Point","coordinates":[-122.388897,37.615659]}
 }

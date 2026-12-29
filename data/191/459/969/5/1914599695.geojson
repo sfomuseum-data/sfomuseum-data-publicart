@@ -1,5 +1,5 @@
 {
-  "id": 1729829283,
+  "id": 1914599695,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -11,8 +11,8 @@
     "flysfo:url": "",
     "geom:area": 0,
     "geom:bbox": "-122.388695,37.613560,-122.388695,37.613560",
-    "geom:latitude": 37.61355966131776,
-    "geom:longitude": -122.3886946649475,
+    "geom:latitude": 37.61356,
+    "geom:longitude": -122.388695,
     "millsfield:wayfinding_detail": "G",
     "millsfield:wayfinding_kind": "ITB",
     "millsfield:waypoint_id": [
@@ -51,7 +51,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1614046301,
-    "wof:geomhash": "463c867b3b7d9d67322866f0792f8c8b",
+    "wof:geomhash": "b5f30979cba4b1dd47732e11f793b4ef",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -80,7 +80,7 @@
     ],
     "wof:id": 1914599695,
     "wof:label": "Untitled (2021-11-09)",
-    "wof:lastmodified": 1721773156,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Untitled",
     "wof:parent_id": 1763588371,
     "wof:placetype": "venue",
@@ -96,10 +96,10 @@
     ]
   },
   "bbox": [
-    -122.3886946649475,
-    37.61355966131776,
-    -122.3886946649475,
-    37.61355966131776
+    -122.388695,
+    37.61356,
+    -122.388695,
+    37.61356
   ],
-  "geometry": {"coordinates":[-122.3886946649475,37.61355966131776],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.388695,37.61356]}
 }

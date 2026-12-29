@@ -1,5 +1,5 @@
 {
-  "id": 1477873979,
+  "id": 1729793267,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -99,7 +99,7 @@
     ],
     "wof:id": 1729793267,
     "wof:label": "Dixon, Willard Death Valley II",
-    "wof:lastmodified": 1731979523,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Death Valley II",
     "wof:parent_id": 102527513,
     "wof:placetype": "venue",
@@ -122,5 +122,5 @@
     -122.383968,
     37.616345
   ],
-  "geometry": {"coordinates":[-122.383968,37.616345],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.383968,37.616345]}
 }

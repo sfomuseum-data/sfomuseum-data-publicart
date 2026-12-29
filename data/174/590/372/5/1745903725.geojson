@@ -1,5 +1,5 @@
 {
-  "id": 1495165711,
+  "id": 1745903725,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -90,7 +90,7 @@
     ],
     "wof:id": 1745903725,
     "wof:label": "Terra-Techne",
-    "wof:lastmodified": 1720821941,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Terra-Techne",
     "wof:parent_id": 1763588263,
     "wof:placetype": "venue",
@@ -112,5 +112,5 @@
     -122.385786,
     37.614438
   ],
-  "geometry": {"coordinates":[-122.385786,37.614438],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.385786,37.614438]}
 }

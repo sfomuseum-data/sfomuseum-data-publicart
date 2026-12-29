@@ -16,8 +16,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384638,37.618549,-122.384638,37.618549",
-    "geom:latitude": 37.61854863958244,
-    "geom:longitude": -122.38463759422302,
+    "geom:latitude": 37.618549,
+    "geom:longitude": -122.384638,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -77,7 +77,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387388,
-    "wof:geomhash": "9ce21ce85683732f88f3ae118f77a3d9",
+    "wof:geomhash": "75bc4ca281a9ce4c71ffe456b98704f4",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -96,7 +96,7 @@
     ],
     "wof:id": 772975769,
     "wof:label": "Thiebaud, Wayne 18th Street Downgrade",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "18th Street Downgrade",
     "wof:parent_id": 1159396267,
     "wof:placetype": "venue",
@@ -114,10 +114,10 @@
     ]
   },
   "bbox": [
-    -122.38463759422302,
-    37.61854863958244,
-    -122.38463759422302,
-    37.61854863958244
+    -122.384638,
+    37.618549,
+    -122.384638,
+    37.618549
   ],
   "geometry": {"type":"Point","coordinates":[-122.384638,37.618549]}
 }

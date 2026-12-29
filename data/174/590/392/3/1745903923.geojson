@@ -1,5 +1,5 @@
 {
-  "id": 1477873937,
+  "id": 1745903923,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -13,8 +13,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.386207,37.618631,-122.386207,37.618631",
-    "geom:latitude": 37.618631386612684,
-    "geom:longitude": -122.3862073235846,
+    "geom:latitude": 37.618631,
+    "geom:longitude": -122.386207,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "E",
     "millsfield:wayfinding_kind": "T3",
@@ -68,7 +68,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1523296715,
-    "wof:geomhash": "93c5544b53915f29a9b0cbd3c62c7e4e",
+    "wof:geomhash": "e07366b999390e1eac87ce2e7f271878",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -97,7 +97,7 @@
     ],
     "wof:id": 1745903923,
     "wof:label": "New Generation",
-    "wof:lastmodified": 1720821805,
+    "wof:lastmodified": 1798585423,
     "wof:name": "New Generation",
     "wof:parent_id": 1763588363,
     "wof:placetype": "venue",
@@ -114,10 +114,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.3862073235846,
-    37.618631386612684,
-    -122.3862073235846,
-    37.618631386612684
+    -122.386207,
+    37.618631,
+    -122.386207,
+    37.618631
   ],
-  "geometry": {"coordinates":[-122.3862073235846,37.618631386612684],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.386207,37.618631]}
 }

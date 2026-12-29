@@ -1,5 +1,5 @@
 {
-  "id": 1477873987,
+  "id": 1745903749,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -17,8 +17,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.381465,37.617204,-122.381465,37.617204",
-    "geom:latitude": 37.617203807349895,
-    "geom:longitude": -122.381465187604,
+    "geom:latitude": 37.617204,
+    "geom:longitude": -122.381465,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "D",
     "millsfield:wayfinding_kind": "T2",
@@ -84,7 +84,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387348,
-    "wof:geomhash": "eab8df5addc26bdf565e0bbf1193695b",
+    "wof:geomhash": "42e9b09c0b1825c393f2854d66e398c9",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903749,
     "wof:label": "Brown, Joan The Journey #2",
-    "wof:lastmodified": 1720821966,
+    "wof:lastmodified": 1798585423,
     "wof:name": "The Journey #2",
     "wof:parent_id": 1763588125,
     "wof:placetype": "venue",
@@ -133,10 +133,10 @@
     ]
   },
   "bbox": [
-    -122.381465187604,
-    37.617203807349895,
-    -122.381465187604,
-    37.617203807349895
+    -122.381465,
+    37.617204,
+    -122.381465,
+    37.617204
   ],
-  "geometry": {"coordinates":[-122.381465187604,37.617203807349895],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.381465,37.617204]}
 }

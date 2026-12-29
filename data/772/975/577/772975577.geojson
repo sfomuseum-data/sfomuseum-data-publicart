@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.392475,37.618349,-122.392475,37.618349",
-    "geom:latitude": 37.61834893100243,
-    "geom:longitude": -122.39247500896454,
+    "geom:latitude": 37.618349,
+    "geom:longitude": -122.392475,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387379,
-    "wof:geomhash": "ff44264389fb1cc204f1a83bb18cdd94",
+    "wof:geomhash": "9bc4b6906e5b779ac4ee5601db040bde",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -95,7 +95,7 @@
     ],
     "wof:id": 772975577,
     "wof:label": "Rigo 99 Thinking of Balmy Alley",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Thinking of Balmy Alley",
     "wof:parent_id": 1159157337,
     "wof:placetype": "venue",
@@ -113,10 +113,10 @@
     ]
   },
   "bbox": [
-    -122.39247500896454,
-    37.61834893100243,
-    -122.39247500896454,
-    37.61834893100243
+    -122.392475,
+    37.618349,
+    -122.392475,
+    37.618349
   ],
   "geometry": {"type":"Point","coordinates":[-122.392475,37.618349]}
 }

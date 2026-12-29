@@ -1,5 +1,5 @@
 {
-  "id": 1729829275,
+  "id": 1745903743,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-11-09",
@@ -11,8 +11,8 @@
     "flysfo:url": "",
     "geom:area": 0,
     "geom:bbox": "-122.386386,37.614214,-122.386386,37.614214",
-    "geom:latitude": 37.61421405015416,
-    "geom:longitude": -122.38638637537798,
+    "geom:latitude": 37.614214,
+    "geom:longitude": -122.386386,
     "millsfield:wayfinding_detail": "B",
     "millsfield:wayfinding_kind": "HMT1",
     "mz:is_current": 0,
@@ -48,7 +48,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1614046299,
-    "wof:geomhash": "b898631387918247f9e82aad42ae23f7",
+    "wof:geomhash": "8b28b621d9072694c038b163292b41d0",
     "wof:hierarchy": [
       {
         "building_id": 1745882083,
@@ -77,7 +77,7 @@
     ],
     "wof:id": 1745903743,
     "wof:label": "Four Corners\r",
-    "wof:lastmodified": 1720804171,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Four Corners\r",
     "wof:parent_id": 1745882227,
     "wof:placetype": "venue",
@@ -93,10 +93,10 @@
     ]
   },
   "bbox": [
-    -122.38638637537798,
-    37.61421405015416,
-    -122.38638637537798,
-    37.61421405015416
+    -122.386386,
+    37.614214,
+    -122.386386,
+    37.614214
   ],
-  "geometry": {"coordinates":[-122.38638637537798,37.61421405015416],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.386386,37.614214]}
 }

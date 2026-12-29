@@ -1,5 +1,5 @@
 {
-  "id": 1477874081,
+  "id": 1745903909,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -17,8 +17,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.391675,37.618094,-122.391675,37.618094",
-    "geom:latitude": 37.61809432385271,
-    "geom:longitude": -122.3916750826582,
+    "geom:latitude": 37.618094,
+    "geom:longitude": -122.391675,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "G",
     "millsfield:wayfinding_kind": "ITB",
@@ -84,7 +84,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387379,
-    "wof:geomhash": "b2146d600c09fb96a51d9746ea051401",
+    "wof:geomhash": "c0a2c82bc894aa8b3e3a13249be1cb1c",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903909,
     "wof:label": "Rigo 99 Thinking of Balmy Alley",
-    "wof:lastmodified": 1720821864,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Thinking of Balmy Alley",
     "wof:parent_id": 1763588433,
     "wof:placetype": "venue",
@@ -133,10 +133,10 @@
     ]
   },
   "bbox": [
-    -122.3916750826582,
-    37.61809432385271,
-    -122.3916750826582,
-    37.61809432385271
+    -122.391675,
+    37.618094,
+    -122.391675,
+    37.618094
   ],
-  "geometry": {"coordinates":[-122.3916750826582,37.61809432385271],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.391675,37.618094]}
 }

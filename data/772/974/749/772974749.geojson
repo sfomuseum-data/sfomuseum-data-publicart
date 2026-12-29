@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.391397,37.617733,-122.391397,37.617733",
-    "geom:latitude": 37.61773280540724,
-    "geom:longitude": -122.39139676094055,
+    "geom:latitude": 37.617733,
+    "geom:longitude": -122.391397,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387354,
-    "wof:geomhash": "17830b5eac120a903a71f66865a6cb67",
+    "wof:geomhash": "aa3371d9d34e3054d1f3a1c0fda72085",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -95,7 +95,7 @@
     ],
     "wof:id": 772974749,
     "wof:label": "deSoto, Lewis Shining Paths: San Francisco’s Sister Cities",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Shining Paths: San Francisco’s Sister Cities",
     "wof:parent_id": 1159157337,
     "wof:placetype": "venue",
@@ -113,10 +113,10 @@
     ]
   },
   "bbox": [
-    -122.39139676094055,
-    37.61773280540724,
-    -122.39139676094055,
-    37.61773280540724
+    -122.391397,
+    37.617733,
+    -122.391397,
+    37.617733
   ],
   "geometry": {"type":"Point","coordinates":[-122.391397,37.617733]}
 }

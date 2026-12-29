@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384385,37.617737,-122.384385,37.617737",
-    "geom:latitude": 37.61773705456675,
-    "geom:longitude": -122.38438546657562,
+    "geom:latitude": 37.617737,
+    "geom:longitude": -122.384385,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -75,7 +75,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387373,
-    "wof:geomhash": "bf5bf8af01896f54199c2595d688d2a2",
+    "wof:geomhash": "1261a596df6c521505648e38eb53a90e",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -93,7 +93,7 @@
     ],
     "wof:id": 772975365,
     "wof:label": "Mullican, Lee The Great Transparents",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "The Great Transparents",
     "wof:parent_id": 1159396121,
     "wof:placetype": "venue",
@@ -111,10 +111,10 @@
     ]
   },
   "bbox": [
-    -122.38438546657562,
-    37.61773705456675,
-    -122.38438546657562,
-    37.61773705456675
+    -122.384385,
+    37.617737,
+    -122.384385,
+    37.617737
   ],
   "geometry": {"type":"Point","coordinates":[-122.384385,37.617737]}
 }

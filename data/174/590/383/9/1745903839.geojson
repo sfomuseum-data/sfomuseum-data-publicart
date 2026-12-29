@@ -1,5 +1,5 @@
 {
-  "id": 1477874009,
+  "id": 1745903839,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -17,8 +17,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.381678,37.617738,-122.381678,37.617738",
-    "geom:latitude": 37.61773804687223,
-    "geom:longitude": -122.38167777989301,
+    "geom:latitude": 37.617738,
+    "geom:longitude": -122.381678,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "D",
     "millsfield:wayfinding_kind": "T2",
@@ -84,7 +84,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387364,
-    "wof:geomhash": "2502aca2c9a3bac19911b8f09db4a505",
+    "wof:geomhash": "7d2e647a7b2ab9b943d79486dc6b4616",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903839,
     "wof:label": "Hoefer, Wade The Peasant's Parade",
-    "wof:lastmodified": 1720821967,
+    "wof:lastmodified": 1798585423,
     "wof:name": "The Peasant's Parade",
     "wof:parent_id": 1763588125,
     "wof:placetype": "venue",
@@ -133,10 +133,10 @@
     ]
   },
   "bbox": [
-    -122.38167777989301,
-    37.61773804687223,
-    -122.38167777989301,
-    37.61773804687223
+    -122.381678,
+    37.617738,
+    -122.381678,
+    37.617738
   ],
-  "geometry": {"coordinates":[-122.38167777989301,37.61773804687223],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.381678,37.617738]}
 }

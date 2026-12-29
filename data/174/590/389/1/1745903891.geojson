@@ -1,5 +1,5 @@
 {
-  "id": 1495165685,
+  "id": 1745903891,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384818,37.612774,-122.384818,37.612774",
-    "geom:latitude": 37.61277421515624,
-    "geom:longitude": -122.38481829554256,
+    "geom:latitude": 37.612774,
+    "geom:longitude": -122.384818,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "B",
     "millsfield:wayfinding_kind": "HMT1",
@@ -59,7 +59,7 @@
     },
     "wof:country": "US",
     "wof:created": 1571259880,
-    "wof:geomhash": "a9b511d5087f24abe39a4cceea16ab09",
+    "wof:geomhash": "a9d663e4180b905fe4e3b8ea98a3f56e",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -88,7 +88,7 @@
     ],
     "wof:id": 1745903891,
     "wof:label": "They are Us, Us is Them",
-    "wof:lastmodified": 1720821930,
+    "wof:lastmodified": 1798585423,
     "wof:name": "They are Us, Us is Them",
     "wof:parent_id": 1763588177,
     "wof:placetype": "venue",
@@ -105,10 +105,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38481829554256,
-    37.61277421515624,
-    -122.38481829554256,
-    37.61277421515624
+    -122.384818,
+    37.612774,
+    -122.384818,
+    37.612774
   ],
-  "geometry": {"coordinates":[-122.38481829554256,37.61277421515624],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384818,37.612774]}
 }

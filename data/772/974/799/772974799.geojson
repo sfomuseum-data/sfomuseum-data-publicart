@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.381870,37.617554,-122.381870,37.617554",
-    "geom:latitude": 37.61755434048812,
-    "geom:longitude": -122.38186955451964,
+    "geom:latitude": 37.617554,
+    "geom:longitude": -122.38187,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -77,7 +77,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387356,
-    "wof:geomhash": "7b9bdd68aedfab8c0b17fea09f2825f8",
+    "wof:geomhash": "d4bc9b9bfac73359e131e7965b2e71d5",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -96,7 +96,7 @@
     ],
     "wof:id": 772974799,
     "wof:label": "Dill, Laddie John Untitled",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Untitled",
     "wof:parent_id": 1159396181,
     "wof:placetype": "venue",
@@ -114,10 +114,10 @@
     ]
   },
   "bbox": [
-    -122.38186955451964,
-    37.61755434048812,
-    -122.38186955451964,
-    37.61755434048812
+    -122.38187,
+    37.617554,
+    -122.38187,
+    37.617554
   ],
   "geometry": {"type":"Point","coordinates":[-122.38187,37.617554]}
 }

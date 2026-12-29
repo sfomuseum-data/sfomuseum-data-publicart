@@ -1,5 +1,5 @@
 {
-  "id": 1477873967,
+  "id": 1745903849,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -107,7 +107,7 @@
     ],
     "wof:id": 1745903849,
     "wof:label": "Butterfield, Deborah Pohina",
-    "wof:lastmodified": 1731966391,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Pohina",
     "wof:parent_id": 1477855987,
     "wof:placetype": "venue",
@@ -132,5 +132,5 @@
     -122.401625,
     37.635562
   ],
-  "geometry": {"coordinates":[-122.401625,37.635562],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.401625,37.635562]}
 }

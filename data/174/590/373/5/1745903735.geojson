@@ -1,5 +1,5 @@
 {
-  "id": 1495165683,
+  "id": 1745903735,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384373,37.613384,-122.384373,37.613384",
-    "geom:latitude": 37.61338441771037,
-    "geom:longitude": -122.38437300985618,
+    "geom:latitude": 37.613384,
+    "geom:longitude": -122.384373,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "B",
     "millsfield:wayfinding_kind": "HMT1",
@@ -61,7 +61,7 @@
     },
     "wof:country": "US",
     "wof:created": 1571259880,
-    "wof:geomhash": "90ad28f14cc7c53776a7df5ace3a29e2",
+    "wof:geomhash": "a12ac36b73acd7c69466b3af91678fd1",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -90,7 +90,7 @@
     ],
     "wof:id": 1745903735,
     "wof:label": "Beyond When the Golden Portal Can Come",
-    "wof:lastmodified": 1720821920,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Beyond When the Golden Portal Can Come",
     "wof:parent_id": 1763588177,
     "wof:placetype": "venue",
@@ -107,10 +107,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38437300985618,
-    37.61338441771037,
-    -122.38437300985618,
-    37.61338441771037
+    -122.384373,
+    37.613384,
+    -122.384373,
+    37.613384
   ],
-  "geometry": {"coordinates":[-122.38437300985618,37.61338441771037],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384373,37.613384]}
 }

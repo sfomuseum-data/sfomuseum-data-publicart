@@ -1,5 +1,5 @@
 {
-  "id": 1477873973,
+  "id": 1729793253,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,10 +14,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3335,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/untitled-3",
-    "geom:area": 3.792775183896589e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389029,37.620543,-122.389023,37.620549",
-    "geom:latitude": 37.62054599999999,
+    "geom:latitude": 37.620546,
     "geom:longitude": -122.389026,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -77,7 +77,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387358,
-    "wof:geomhash": "842387f2a46aad84a1cc64eea4c48a95",
+    "wof:geomhash": "65fc2409645f4916f82f1996b118696b",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -106,7 +106,7 @@
     ],
     "wof:id": 1729793253,
     "wof:label": "Francis, Sam Untitled",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Untitled",
     "wof:parent_id": 1729792489,
     "wof:placetype": "venue",
@@ -126,10 +126,10 @@
     ]
   },
   "bbox": [
-    -122.38902945299998,
-    37.62054325399998,
-    -122.38902254700002,
-    37.620548746
+    -122.389029,
+    37.620543,
+    -122.389023,
+    37.620549
   ],
-  "geometry": {"coordinates":[[[-122.38902254700002,37.620548746],[-122.38902945299998,37.620548746],[-122.38902945299998,37.62054325399998],[-122.38902254700002,37.62054325399998],[-122.38902254700002,37.620548746]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.389023,37.620549],[-122.389029,37.620549],[-122.389029,37.620543],[-122.389023,37.620543],[-122.389023,37.620549]]]}
 }

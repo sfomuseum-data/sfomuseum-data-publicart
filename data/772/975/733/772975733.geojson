@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.392169,37.618183,-122.392169,37.618183",
-    "geom:latitude": 37.61818321496498,
-    "geom:longitude": -122.39216923713684,
+    "geom:latitude": 37.618183,
+    "geom:longitude": -122.392169,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387386,
-    "wof:geomhash": "0d567cbcb057ae4022937e07893b05be",
+    "wof:geomhash": "1df731bad6959275c44d2cd2f98a8ab4",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -95,7 +95,7 @@
     ],
     "wof:id": 772975733,
     "wof:label": "Sonnier, Keith Ceiling Flood",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Ceiling Flood",
     "wof:parent_id": 1159157337,
     "wof:placetype": "venue",
@@ -113,10 +113,10 @@
     ]
   },
   "bbox": [
-    -122.39216923713684,
-    37.61818321496498,
-    -122.39216923713684,
-    37.61818321496498
+    -122.392169,
+    37.618183,
+    -122.392169,
+    37.618183
   ],
   "geometry": {"type":"Point","coordinates":[-122.392169,37.618183]}
 }

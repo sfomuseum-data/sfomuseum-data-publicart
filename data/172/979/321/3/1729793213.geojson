@@ -1,5 +1,5 @@
 {
-  "id": 1477874009,
+  "id": 1729793213,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,7 +14,7 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3314,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/peasants-parade",
-    "geom:area": 3.791676787483543e-11,
+    "geom:area": 3.60000000313803e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.381862,37.617670,-122.381856,37.617676",
     "geom:latitude": 37.617672999999996,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387364,
-    "wof:geomhash": "933d094a41b8e6676b09679e16d6b289",
+    "wof:geomhash": "d00842f2e3085408962420fcaedeb3d2",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793213,
     "wof:label": "Hoefer, Wade The Peasant's Parade",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "The Peasant's Parade",
     "wof:parent_id": 1729792391,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.38186245200001,
-    37.61767025400002,
-    -122.38185554799998,
-    37.617675745999975
+    -122.381862,
+    37.61767,
+    -122.381856,
+    37.617676
   ],
-  "geometry": {"coordinates":[[[-122.38185554799998,37.617675745999975],[-122.38186245200001,37.617675745999975],[-122.38186245200001,37.61767025400002],[-122.38185554799998,37.61767025400002],[-122.38185554799998,37.617675745999975]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.381856,37.617676],[-122.381862,37.617676],[-122.381862,37.61767],[-122.381856,37.61767],[-122.381856,37.617676]]]}
 }

@@ -1,5 +1,5 @@
 {
-  "id": 1477873981,
+  "id": 1729793081,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,10 +14,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3292,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/untitled",
-    "geom:area": 3.791676795509834e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.382999,37.616506,-122.382993,37.616512",
-    "geom:latitude": 37.61650900000001,
+    "geom:latitude": 37.616509,
     "geom:longitude": -122.38299599999999,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -77,7 +77,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387357,
-    "wof:geomhash": "67721b0879624de4a5ed250ee4428278",
+    "wof:geomhash": "20215a112b93d5c4d0d36dc7886da5fd",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -106,7 +106,7 @@
     ],
     "wof:id": 1729793081,
     "wof:label": "Eversley, Fred Untitled",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Untitled",
     "wof:parent_id": 1729792433,
     "wof:placetype": "venue",
@@ -126,10 +126,10 @@
     ]
   },
   "bbox": [
-    -122.38299945199998,
-    37.616506254,
-    -122.382992548,
-    37.616511746000015
+    -122.382999,
+    37.616506,
+    -122.382993,
+    37.616512
   ],
-  "geometry": {"coordinates":[[[-122.382992548,37.616511746000015],[-122.38299945199998,37.616511746000015],[-122.38299945199998,37.616506254],[-122.382992548,37.616506254],[-122.382992548,37.616511746000015]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.382993,37.616512],[-122.382999,37.616512],[-122.382999,37.616506],[-122.382993,37.616506],[-122.382993,37.616512]]]}
 }

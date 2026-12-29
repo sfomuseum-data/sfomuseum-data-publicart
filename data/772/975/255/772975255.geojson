@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.387331,37.614665,-122.387331,37.614665",
-    "geom:latitude": 37.61466484885386,
-    "geom:longitude": -122.38733053207397,
+    "geom:latitude": 37.614665,
+    "geom:longitude": -122.387331,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387369,
-    "wof:geomhash": "53126457520321abe86fc097dd1ab248",
+    "wof:geomhash": "d3f977a1afa805aa79700170883e553a",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -95,7 +95,7 @@
     ],
     "wof:id": 772975255,
     "wof:label": "Kozloff, Joyce Bay Area Victorian, Bay Area Deco, Bay Area Funk",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Bay Area Victorian, Bay Area Deco, Bay Area Funk",
     "wof:parent_id": 1159157319,
     "wof:placetype": "venue",
@@ -113,10 +113,10 @@
     ]
   },
   "bbox": [
-    -122.38733053207397,
-    37.61466484885386,
-    -122.38733053207397,
-    37.61466484885386
+    -122.387331,
+    37.614665,
+    -122.387331,
+    37.614665
   ],
   "geometry": {"type":"Point","coordinates":[-122.387331,37.614665]}
 }

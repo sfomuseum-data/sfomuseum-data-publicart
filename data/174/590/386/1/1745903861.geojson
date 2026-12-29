@@ -1,5 +1,5 @@
 {
-  "id": 1477874067,
+  "id": 1745903861,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903861,
     "wof:label": "Flight Patterns",
-    "wof:lastmodified": 1720821945,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Flight Patterns",
     "wof:parent_id": 1763588261,
     "wof:placetype": "venue",
@@ -138,5 +138,5 @@
     -122.384273,
     37.615558
   ],
-  "geometry": {"coordinates":[-122.384273,37.615558],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384273,37.615558]}
 }

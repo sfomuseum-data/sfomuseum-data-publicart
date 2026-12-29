@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389026,37.620546,-122.389026,37.620546",
-    "geom:latitude": 37.62054569587897,
-    "geom:longitude": -122.38902568817139,
+    "geom:latitude": 37.620546,
+    "geom:longitude": -122.389026,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -77,7 +77,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387358,
-    "wof:geomhash": "901e5b26e560ebbc207035809a18fed4",
+    "wof:geomhash": "6b9bd39181cb7929217b6f7a14ed0233",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -96,7 +96,7 @@
     ],
     "wof:id": 772974885,
     "wof:label": "Francis, Sam Untitled",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Untitled",
     "wof:parent_id": 1159396301,
     "wof:placetype": "venue",
@@ -114,10 +114,10 @@
     ]
   },
   "bbox": [
-    -122.38902568817139,
-    37.62054569587897,
-    -122.38902568817139,
-    37.62054569587897
+    -122.389026,
+    37.620546,
+    -122.389026,
+    37.620546
   ],
   "geometry": {"type":"Point","coordinates":[-122.389026,37.620546]}
 }

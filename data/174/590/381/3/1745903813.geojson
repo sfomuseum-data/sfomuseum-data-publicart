@@ -1,5 +1,5 @@
 {
-  "id": 1477874055,
+  "id": 1745903813,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -112,7 +112,7 @@
     ],
     "wof:id": 1745903813,
     "wof:label": "Tchakalian, Sam Hitwood",
-    "wof:lastmodified": 1720822011,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Hitwood",
     "wof:parent_id": 1763588165,
     "wof:placetype": "venue",
@@ -137,5 +137,5 @@
     -122.384284,
     37.617536
   ],
-  "geometry": {"coordinates":[-122.384284,37.617536],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384284,37.617536]}
 }

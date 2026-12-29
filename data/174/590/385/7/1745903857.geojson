@@ -1,5 +1,5 @@
 {
-  "id": 1477873901,
+  "id": 1745903857,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -13,8 +13,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.392351,37.618385,-122.392351,37.618385",
-    "geom:latitude": 37.618385241693474,
-    "geom:longitude": -122.39235147790346,
+    "geom:latitude": 37.618385,
+    "geom:longitude": -122.392351,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "G",
     "millsfield:wayfinding_kind": "ITB",
@@ -63,7 +63,7 @@
     },
     "wof:country": "US",
     "wof:created": 1612389359,
-    "wof:geomhash": "ac70baf81ec946f8d4eea6b8da3e5605",
+    "wof:geomhash": "c7828d759fa77b31da3f86ae8d3afd1d",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -92,7 +92,7 @@
     ],
     "wof:id": 1745903857,
     "wof:label": "Mondrian Meets the Beatles",
-    "wof:lastmodified": 1720821860,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Mondrian Meets the Beatles",
     "wof:parent_id": 1763588433,
     "wof:placetype": "venue",
@@ -109,10 +109,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.39235147790346,
-    37.618385241693474,
-    -122.39235147790346,
-    37.618385241693474
+    -122.392351,
+    37.618385,
+    -122.392351,
+    37.618385
   ],
-  "geometry": {"coordinates":[-122.39235147790346,37.618385241693474],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.392351,37.618385]}
 }

@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.388720,37.613581,-122.388720,37.613581",
-    "geom:latitude": 37.61358126054273,
-    "geom:longitude": -122.38871991634367,
+    "geom:latitude": 37.613581,
+    "geom:longitude": -122.38872,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387367,
-    "wof:geomhash": "b02203936c6193b38c4754c06cdc7d07",
+    "wof:geomhash": "afa3155255a988bc01925a6d767cacbc",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -95,7 +95,7 @@
     ],
     "wof:id": 772975163,
     "wof:label": "Hudson, Robert Horse of Another Color",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Horse of Another Color",
     "wof:parent_id": 1159157339,
     "wof:placetype": "venue",
@@ -113,10 +113,10 @@
     ]
   },
   "bbox": [
-    -122.38871991634367,
-    37.61358126054273,
-    -122.38871991634367,
-    37.61358126054273
+    -122.38872,
+    37.613581,
+    -122.38872,
+    37.613581
   ],
   "geometry": {"type":"Point","coordinates":[-122.38872,37.613581]}
 }

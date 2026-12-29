@@ -1,5 +1,5 @@
 {
-  "id": 1477873913,
+  "id": 1745903931,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -97,7 +97,7 @@
     ],
     "wof:id": 1745903931,
     "wof:label": "Simpson, David Storm, Stars, and Stripes",
-    "wof:lastmodified": 1720821811,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Storm, Stars, and Stripes",
     "wof:parent_id": 1763588365,
     "wof:placetype": "venue",
@@ -119,5 +119,5 @@
     -122.385167,
     37.617832
   ],
-  "geometry": {"coordinates":[-122.385167,37.617832],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.385167,37.617832]}
 }

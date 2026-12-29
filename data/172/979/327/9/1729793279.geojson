@@ -1,5 +1,5 @@
 {
-  "id": 1477873975,
+  "id": 1729793279,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,11 +14,11 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3330,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/san-francisco-nova",
-    "geom:area": 3.792916513621368e-11,
+    "geom:area": 3.4999999993797246e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384523,37.618517,-122.384516,37.618522",
-    "geom:latitude": 37.618519319500024,
-    "geom:longitude": -122.38451926550002,
+    "geom:latitude": 37.6185195,
+    "geom:longitude": -122.38451950000001,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387340,
-    "wof:geomhash": "e7f9461c485b0eb2bd800d9c94f76d52",
+    "wof:geomhash": "f53b5c4ca85ff1af5e2ca370fae3f823",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793279,
     "wof:label": "Bechtle, Robert San Francisco Nova",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "San Francisco Nova",
     "wof:parent_id": 1729792551,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.38452271800003,
-    37.61851657300002,
-    -122.38451581300001,
-    37.618522066000025
+    -122.384523,
+    37.618517,
+    -122.384516,
+    37.618522
   ],
-  "geometry": {"coordinates":[[[-122.38451581300001,37.618522066000025],[-122.38452271800003,37.618522066000025],[-122.38452271800003,37.61851657300002],[-122.38451581300001,37.61851657300002],[-122.38451581300001,37.618522066000025]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.384516,37.618522],[-122.384523,37.618522],[-122.384523,37.618517],[-122.384516,37.618517],[-122.384516,37.618522]]]}
 }

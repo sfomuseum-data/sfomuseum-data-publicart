@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.388809,37.617413,-122.388809,37.617413",
-    "geom:latitude": 37.617412919967755,
-    "geom:longitude": -122.3888093869274,
+    "geom:latitude": 37.617413,
+    "geom:longitude": -122.388809,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -80,7 +80,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387392,
-    "wof:geomhash": "9a9aefa1dc7be778130ae6fe9741e91b",
+    "wof:geomhash": "502199260f2b7ae2c9144e9fb725c25b",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -98,7 +98,7 @@
     ],
     "wof:id": 772975857,
     "wof:label": "BFILRYD",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "BFILRYD",
     "wof:parent_id": 1159157307,
     "wof:placetype": "venue",
@@ -116,10 +116,10 @@
     ]
   },
   "bbox": [
-    -122.3888093869274,
-    37.617412919967755,
-    -122.3888093869274,
-    37.617412919967755
+    -122.388809,
+    37.617413,
+    -122.388809,
+    37.617413
   ],
   "geometry": {"type":"Point","coordinates":[-122.388809,37.617413]}
 }

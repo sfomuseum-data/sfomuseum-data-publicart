@@ -1,5 +1,5 @@
 {
-  "id": 1477873921,
+  "id": 1729793227,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-05-25",
@@ -10,10 +10,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 21551,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/high-heels-going-heaven",
-    "geom:area": 3.79167682672824e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.383793,37.615828,-122.383787,37.615834",
-    "geom:latitude": 37.615831000000014,
+    "geom:latitude": 37.615831,
     "geom:longitude": -122.38379,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -57,7 +57,7 @@
     },
     "wof:country": "US",
     "wof:created": 1523296714,
-    "wof:geomhash": "c12f3a650d718e0f56bc13e2f297978e",
+    "wof:geomhash": "bea0a6adaecf1ead9db1fa52d9294f5d",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -86,7 +86,7 @@
     ],
     "wof:id": 1729793227,
     "wof:label": "High Heels for Going to Heaven ",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "High Heels for Going to Heaven ",
     "wof:parent_id": 1729792433,
     "wof:placetype": "venue",
@@ -103,10 +103,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38379345200002,
-    37.61582825400001,
-    -122.38378654799999,
-    37.61583374600002
+    -122.383793,
+    37.615828,
+    -122.383787,
+    37.615834
   ],
-  "geometry": {"coordinates":[[[-122.38378654799999,37.61583374600002],[-122.38379345200002,37.61583374600002],[-122.38379345200002,37.61582825400001],[-122.38378654799999,37.61582825400001],[-122.38378654799999,37.61583374600002]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.383787,37.615834],[-122.383793,37.615834],[-122.383793,37.615828],[-122.383787,37.615828],[-122.383787,37.615834]]]}
 }

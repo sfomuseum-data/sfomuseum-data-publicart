@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.381419,37.617822,-122.381419,37.617822",
-    "geom:latitude": 37.61782203770618,
-    "geom:longitude": -122.38141894340514,
+    "geom:latitude": 37.617822,
+    "geom:longitude": -122.381419,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387378,
-    "wof:geomhash": "14b4a9d36927cc5c107c0a22bc017209",
+    "wof:geomhash": "5411d8b30e74fd4e60e58c6e96d02527",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -95,7 +95,7 @@
     ],
     "wof:id": 772975537,
     "wof:label": "Ramirez, Robert Urns",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Urns",
     "wof:parent_id": 1159396181,
     "wof:placetype": "venue",
@@ -113,10 +113,10 @@
     ]
   },
   "bbox": [
-    -122.38141894340514,
-    37.61782203770618,
-    -122.38141894340514,
-    37.61782203770618
+    -122.381419,
+    37.617822,
+    -122.381419,
+    37.617822
   ],
   "geometry": {"type":"Point","coordinates":[-122.381419,37.617822]}
 }

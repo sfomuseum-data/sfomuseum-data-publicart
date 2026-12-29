@@ -1,5 +1,5 @@
 {
-  "id": 1477873929,
+  "id": 1745903855,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -97,7 +97,7 @@
     ],
     "wof:id": 1745903855,
     "wof:label": "Strangerhood",
-    "wof:lastmodified": 1720821816,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Strangerhood",
     "wof:parent_id": 1763588359,
     "wof:placetype": "venue",
@@ -119,5 +119,5 @@
     -122.385796,
     37.618144
   ],
-  "geometry": {"coordinates":[-122.385796,37.618144],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.385796,37.618144]}
 }

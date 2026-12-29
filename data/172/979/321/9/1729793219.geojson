@@ -1,5 +1,5 @@
 {
-  "id": 1477873993,
+  "id": 1729793219,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,10 +14,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3280,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/waiting",
-    "geom:area": 3.791676795509834e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389976,37.611721,-122.389970,37.611727",
-    "geom:latitude": 37.61172399999998,
+    "geom:latitude": 37.611724,
     "geom:longitude": -122.389973,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387371,
-    "wof:geomhash": "be3f8596bf209c3011cc32554543a5cb",
+    "wof:geomhash": "326cae985a7fb33f673ca83486c71bf7",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793219,
     "wof:label": "Sultan, Larry and Mike Mandel Waiting",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Waiting",
     "wof:parent_id": 1729792581,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.38997645199998,
-    37.611721253999974,
-    -122.38996954800001,
-    37.61172674599999
+    -122.389976,
+    37.611721,
+    -122.38997,
+    37.611727
   ],
-  "geometry": {"coordinates":[[[-122.38996954800001,37.61172674599999],[-122.38997645199998,37.61172674599999],[-122.38997645199998,37.611721253999974],[-122.38996954800001,37.611721253999974],[-122.38996954800001,37.61172674599999]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.38997,37.611727],[-122.389976,37.611727],[-122.389976,37.611721],[-122.38997,37.611721],[-122.38997,37.611727]]]}
 }

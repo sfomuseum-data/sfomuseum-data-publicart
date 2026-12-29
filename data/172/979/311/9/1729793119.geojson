@@ -1,5 +1,5 @@
 {
-  "id": 1477873933,
+  "id": 1729793119,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-05-25",
@@ -10,10 +10,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 21553,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/forever-sky",
-    "geom:area": 3.791676795509834e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.386593,37.618180,-122.386587,37.618186",
-    "geom:latitude": 37.61818299999999,
+    "geom:latitude": 37.618183,
     "geom:longitude": -122.38659000000001,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -60,7 +60,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1523296715,
-    "wof:geomhash": "984ad53d713357531799f88ff482e997",
+    "wof:geomhash": "d9697db91237955f9b228c792fbd9245",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -89,7 +89,7 @@
     ],
     "wof:id": 1729793119,
     "wof:label": "Forever in the Sky",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Forever in the Sky",
     "wof:parent_id": 1729792577,
     "wof:placetype": "venue",
@@ -106,10 +106,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.386593452,
-    37.61818025399998,
-    -122.38658654800003,
-    37.618185745999995
+    -122.386593,
+    37.61818,
+    -122.386587,
+    37.618186
   ],
-  "geometry": {"coordinates":[[[-122.38658654800003,37.618185745999995],[-122.386593452,37.618185745999995],[-122.386593452,37.61818025399998],[-122.38658654800003,37.61818025399998],[-122.38658654800003,37.618185745999995]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.386587,37.618186],[-122.386593,37.618186],[-122.386593,37.61818],[-122.386587,37.61818],[-122.386587,37.618186]]]}
 }

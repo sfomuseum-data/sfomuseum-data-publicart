@@ -1,5 +1,5 @@
 {
-  "id": 1495165713,
+  "id": 1745903827,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384565,37.612957,-122.384565,37.612957",
-    "geom:latitude": 37.61295659134395,
-    "geom:longitude": -122.38456493196448,
+    "geom:latitude": 37.612957,
+    "geom:longitude": -122.384565,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "B",
     "millsfield:wayfinding_kind": "HMT1",
@@ -61,7 +61,7 @@
     },
     "wof:country": "US",
     "wof:created": 1571259884,
-    "wof:geomhash": "79303b6a3b58935209bbd2a242bf8c02",
+    "wof:geomhash": "213840836a84fab76ad0c92297a66590",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -90,7 +90,7 @@
     ],
     "wof:id": 1745903827,
     "wof:label": "Red Cadmium Giant",
-    "wof:lastmodified": 1720821927,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Red Cadmium Giant",
     "wof:parent_id": 1763588177,
     "wof:placetype": "venue",
@@ -107,10 +107,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38456493196448,
-    37.61295659134395,
-    -122.38456493196448,
-    37.61295659134395
+    -122.384565,
+    37.612957,
+    -122.384565,
+    37.612957
   ],
-  "geometry": {"coordinates":[-122.38456493196448,37.61295659134395],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384565,37.612957]}
 }

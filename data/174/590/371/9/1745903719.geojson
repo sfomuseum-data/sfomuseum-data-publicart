@@ -1,5 +1,5 @@
 {
-  "id": 1477874041,
+  "id": 1745903719,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903719,
     "wof:label": "Hung, Su-Chen Welcome",
-    "wof:lastmodified": 1720821832,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Welcome",
     "wof:parent_id": 1763588371,
     "wof:placetype": "venue",
@@ -138,5 +138,5 @@
     -122.388569,
     37.614117
   ],
-  "geometry": {"coordinates":[-122.388569,37.614117],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.388569,37.614117]}
 }

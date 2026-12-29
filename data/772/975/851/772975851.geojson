@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.382304,37.614814,-122.382304,37.614814",
-    "geom:latitude": 37.6148135754289,
-    "geom:longitude": -122.38230407238005,
+    "geom:latitude": 37.614814,
+    "geom:longitude": -122.382304,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -71,7 +71,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387392,
-    "wof:geomhash": "8863101ecaa0c7a63fea848dc91ff19c",
+    "wof:geomhash": "21ebac399e834a1d8c1d865948661e86",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -90,7 +90,7 @@
     ],
     "wof:id": 772975851,
     "wof:label": "Zajac, Jack Falling Water, Santa Cruz VII",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Falling Water, Santa Cruz VII",
     "wof:parent_id": 1159157323,
     "wof:placetype": "venue",
@@ -108,10 +108,10 @@
     ]
   },
   "bbox": [
-    -122.38230407238005,
-    37.6148135754289,
-    -122.38230407238005,
-    37.6148135754289
+    -122.382304,
+    37.614814,
+    -122.382304,
+    37.614814
   ],
   "geometry": {"type":"Point","coordinates":[-122.382304,37.614814]}
 }

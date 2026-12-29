@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384677,37.618858,-122.384677,37.618858",
-    "geom:latitude": 37.61885801340816,
-    "geom:longitude": -122.38467732287123,
+    "geom:latitude": 37.618858,
+    "geom:longitude": -122.384677,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -75,7 +75,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387389,
-    "wof:geomhash": "7f6abaa8d7eb99ab70b51d0a28481eb5",
+    "wof:geomhash": "b877dfc52ed2c9f64a2cceabee5d5272",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -94,7 +94,7 @@
     ],
     "wof:id": 772975785,
     "wof:label": "Torlakson, James Behind Ted McMann's Garage",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Behind Ted McMann's Garage",
     "wof:parent_id": 1159396267,
     "wof:placetype": "venue",
@@ -112,10 +112,10 @@
     ]
   },
   "bbox": [
-    -122.38467732287123,
-    37.61885801340816,
-    -122.38467732287123,
-    37.61885801340816
+    -122.384677,
+    37.618858,
+    -122.384677,
+    37.618858
   ],
   "geometry": {"type":"Point","coordinates":[-122.384677,37.618858]}
 }

@@ -1,5 +1,5 @@
 {
-  "id": 1477874047,
+  "id": 1729793265,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -15,7 +15,7 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3329,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/18th-street-downgrade",
-    "geom:area": 3.791676756265138e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384641,37.618546,-122.384635,37.618552",
     "geom:latitude": 37.618549,
@@ -77,7 +77,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387388,
-    "wof:geomhash": "b2591ada8057c329f7bfcd1a662bb3bf",
+    "wof:geomhash": "d9b69d9b67d68fa1e59e6585e78b01ba",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -106,7 +106,7 @@
     ],
     "wof:id": 1729793265,
     "wof:label": "Thiebaud, Wayne 18th Street Downgrade",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "18th Street Downgrade",
     "wof:parent_id": 1729792551,
     "wof:placetype": "venue",
@@ -126,10 +126,10 @@
     ]
   },
   "bbox": [
-    -122.38464145199998,
-    37.61854625400002,
-    -122.38463454800001,
-    37.61855174599998
+    -122.384641,
+    37.618546,
+    -122.384635,
+    37.618552
   ],
-  "geometry": {"coordinates":[[[-122.38463454800001,37.61855174599998],[-122.38464145199998,37.61855174599998],[-122.38464145199998,37.61854625400002],[-122.38463454800001,37.61854625400002],[-122.38463454800001,37.61855174599998]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.384635,37.618552],[-122.384641,37.618552],[-122.384641,37.618546],[-122.384635,37.618546],[-122.384635,37.618552]]]}
 }

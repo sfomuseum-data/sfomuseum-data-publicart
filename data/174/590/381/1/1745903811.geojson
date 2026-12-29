@@ -1,5 +1,5 @@
 {
-  "id": 1495165705,
+  "id": 1745903811,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.385485,37.611468,-122.385485,37.611468",
-    "geom:latitude": 37.61146846218048,
-    "geom:longitude": -122.38548470566732,
+    "geom:latitude": 37.611468,
+    "geom:longitude": -122.385485,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "B",
     "millsfield:wayfinding_kind": "HMT1",
@@ -61,7 +61,7 @@
     },
     "wof:country": "US",
     "wof:created": 1571259883,
-    "wof:geomhash": "4eda43931306521bfb47a0070dcc7b12",
+    "wof:geomhash": "229a1223f8c82db945824bdec7a3dca9",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -90,7 +90,7 @@
     ],
     "wof:id": 1745903811,
     "wof:label": "Prisoners Repast",
-    "wof:lastmodified": 1720821926,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Prisoners Repast",
     "wof:parent_id": 1763588177,
     "wof:placetype": "venue",
@@ -107,10 +107,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38548470566732,
-    37.61146846218048,
-    -122.38548470566732,
-    37.61146846218048
+    -122.385485,
+    37.611468,
+    -122.385485,
+    37.611468
   ],
-  "geometry": {"coordinates":[-122.38548470566732,37.61146846218048],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.385485,37.611468]}
 }

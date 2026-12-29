@@ -1,5 +1,5 @@
 {
-  "id": 1477874015,
+  "id": 1729793257,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,10 +14,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3246,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/anemone",
-    "geom:area": 3.791676795509834e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389190,37.615737,-122.389184,37.615743",
-    "geom:latitude": 37.61574000000002,
+    "geom:latitude": 37.61574,
     "geom:longitude": -122.38918699999999,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387369,
-    "wof:geomhash": "ffeee30747162583f01deeea7860ee5b",
+    "wof:geomhash": "0bd2bd1e7e8318111cf697f1602674f0",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793257,
     "wof:label": "Anemone",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Anemone",
     "wof:parent_id": 1729792679,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.38919045199998,
-    37.61573725400001,
-    -122.389183548,
-    37.61574274600002
+    -122.38919,
+    37.615737,
+    -122.389184,
+    37.615743
   ],
-  "geometry": {"coordinates":[[[-122.389183548,37.61574274600002],[-122.38919045199998,37.61574274600002],[-122.38919045199998,37.61573725400001],[-122.389183548,37.61573725400001],[-122.389183548,37.61574274600002]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.389184,37.615743],[-122.38919,37.615743],[-122.38919,37.615737],[-122.389184,37.615737],[-122.389184,37.615743]]]}
 }

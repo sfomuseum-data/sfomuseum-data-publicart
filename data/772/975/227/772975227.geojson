@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.383892,37.615984,-122.383892,37.615984",
-    "geom:latitude": 37.61598425565507,
-    "geom:longitude": -122.38389194011688,
+    "geom:latitude": 37.615984,
+    "geom:longitude": -122.383892,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387368,
-    "wof:geomhash": "2d09aca1bca06b01070d1b27901851b0",
+    "wof:geomhash": "af3080dc119f7bf85d0f59b4e89d1504",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -95,7 +95,7 @@
     ],
     "wof:id": 772975227,
     "wof:label": "Katano, Marc Greeting A Totem",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Greeting A Totem",
     "wof:parent_id": 1159157327,
     "wof:placetype": "venue",
@@ -113,10 +113,10 @@
     ]
   },
   "bbox": [
-    -122.38389194011688,
-    37.61598425565507,
-    -122.38389194011688,
-    37.61598425565507
+    -122.383892,
+    37.615984,
+    -122.383892,
+    37.615984
   ],
   "geometry": {"type":"Point","coordinates":[-122.383892,37.615984]}
 }

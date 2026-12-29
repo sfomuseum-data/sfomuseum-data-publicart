@@ -1,5 +1,5 @@
 {
-  "id": 1477874023,
+  "id": 1745903899,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -118,7 +118,7 @@
     ],
     "wof:id": 1745903899,
     "wof:label": "BFILRYD",
-    "wof:lastmodified": 1720821861,
+    "wof:lastmodified": 1798585423,
     "wof:name": "BFILRYD",
     "wof:parent_id": 1763588433,
     "wof:placetype": "venue",
@@ -143,5 +143,5 @@
     -122.388809,
     37.617413
   ],
-  "geometry": {"coordinates":[-122.388809,37.617413],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.388809,37.617413]}
 }

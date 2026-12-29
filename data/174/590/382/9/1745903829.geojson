@@ -1,5 +1,5 @@
 {
-  "id": 1360702203,
+  "id": 1745903829,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -110,7 +110,7 @@
     ],
     "wof:id": 1745903829,
     "wof:label": "Adams, Mark Garden Outside the Gate",
-    "wof:lastmodified": 1720822014,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Garden Outside the Gate",
     "wof:parent_id": 1763588165,
     "wof:placetype": "venue",
@@ -135,5 +135,5 @@
     -122.383354,
     37.617314
   ],
-  "geometry": {"coordinates":[-122.383354,37.617314],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.383354,37.617314]}
 }

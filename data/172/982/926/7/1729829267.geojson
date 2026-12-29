@@ -1,5 +1,5 @@
 {
-  "id": 1360702203,
+  "id": 1729829267,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,11 +14,11 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": "",
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/garden-outside-gate",
-    "geom:area": 3.792916513621368e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.383524,37.617665,-122.383518,37.617671",
-    "geom:latitude": 37.61766823350001,
-    "geom:longitude": -122.38352098549998,
+    "geom:latitude": 37.617668,
+    "geom:longitude": -122.383521,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387337,
-    "wof:geomhash": "0ffaa659907fadaac0a2a23ab04ff3ed",
+    "wof:geomhash": "a44876edc078643886af02b558ebb013",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729829267,
     "wof:label": "Adams, Mark Garden Outside the Gate",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Garden Outside the Gate",
     "wof:parent_id": 1729792433,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.383524438,
-    37.61766548700001,
-    -122.38351753299997,
-    37.617670980000014
+    -122.383524,
+    37.617665,
+    -122.383518,
+    37.617671
   ],
-  "geometry": {"coordinates":[[[-122.38351753299997,37.617670980000014],[-122.383524438,37.617670980000014],[-122.383524438,37.61766548700001],[-122.38351753299997,37.61766548700001],[-122.38351753299997,37.617670980000014]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.383518,37.617671],[-122.383524,37.617671],[-122.383524,37.617665],[-122.383518,37.617665],[-122.383518,37.617671]]]}
 }

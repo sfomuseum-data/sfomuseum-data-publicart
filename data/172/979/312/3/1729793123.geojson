@@ -1,5 +1,5 @@
 {
-  "id": 1477873945,
+  "id": 1729793123,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,7 +14,7 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3243,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/air",
-    "geom:area": 3.791676787483543e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389780,37.615461,-122.389774,37.615467",
     "geom:latitude": 37.615464,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387354,
-    "wof:geomhash": "8cb483e91c3259d76c967853fbd4e597",
+    "wof:geomhash": "56426cde8856968410a831b8df63544d",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793123,
     "wof:label": "DeSoto, Lewis On The Air",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "On The Air",
     "wof:parent_id": 1729792693,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.38978045200002,
-    37.615461254000024,
-    -122.389773548,
-    37.61546674599998
+    -122.38978,
+    37.615461,
+    -122.389774,
+    37.615467
   ],
-  "geometry": {"coordinates":[[[-122.389773548,37.61546674599998],[-122.38978045200002,37.61546674599998],[-122.38978045200002,37.615461254000024],[-122.389773548,37.615461254000024],[-122.389773548,37.61546674599998]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.389774,37.615467],[-122.38978,37.615467],[-122.38978,37.615461],[-122.389774,37.615461],[-122.389774,37.615467]]]}
 }

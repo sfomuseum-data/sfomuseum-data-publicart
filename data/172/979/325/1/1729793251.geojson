@@ -1,5 +1,5 @@
 {
-  "id": 1477874063,
+  "id": 1729793251,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,7 +14,7 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3247,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/gateway",
-    "geom:area": 3.791676756265138e-11,
+    "geom:area": 3.60000000313803e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389115,37.615486,-122.389109,37.615492",
     "geom:latitude": 37.615489,
@@ -77,7 +77,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387368,
-    "wof:geomhash": "f26331e0bf6da24d1e224a232bad87e4",
+    "wof:geomhash": "707c1680e37cd33e9284cbf9b8bbb70a",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -106,7 +106,7 @@
     ],
     "wof:id": 1729793251,
     "wof:label": "Kang, Ik-Joong Gateway",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Gateway",
     "wof:parent_id": 1729792679,
     "wof:placetype": "venue",
@@ -126,10 +126,10 @@
     ]
   },
   "bbox": [
-    -122.389115452,
-    37.61548625400002,
-    -122.38910854800002,
-    37.615491745999975
+    -122.389115,
+    37.615486,
+    -122.389109,
+    37.615492
   ],
-  "geometry": {"coordinates":[[[-122.38910854800002,37.615491745999975],[-122.389115452,37.615491745999975],[-122.389115452,37.61548625400002],[-122.38910854800002,37.61548625400002],[-122.38910854800002,37.615491745999975]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.389109,37.615492],[-122.389115,37.615492],[-122.389115,37.615486],[-122.389109,37.615486],[-122.389109,37.615492]]]}
 }

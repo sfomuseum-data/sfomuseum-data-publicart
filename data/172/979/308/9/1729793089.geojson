@@ -1,5 +1,5 @@
 {
-  "id": 1477873969,
+  "id": 1729793089,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,11 +14,11 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3284,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/fly-flight-fugit",
-    "geom:area": 3.791676795509834e-11,
+    "geom:area": 3.600000007401286e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.390960,37.617704,-122.390954,37.617710",
-    "geom:latitude": 37.617706999999996,
-    "geom:longitude": -122.39095700000001,
+    "geom:latitude": 37.617707,
+    "geom:longitude": -122.390957,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387349,
-    "wof:geomhash": "69dd168d23c3de53551b04906840e778",
+    "wof:geomhash": "b7f250f7764c95d0459e7cf8547fa915",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793089,
     "wof:label": "Carnwath, Squeak Fly, Flight, Fugit",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Fly, Flight, Fugit",
     "wof:parent_id": 1729792643,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.390960452,
-    37.61770425399999,
-    -122.39095354800003,
-    37.617709746
+    -122.39096,
+    37.617704,
+    -122.390954,
+    37.61771
   ],
-  "geometry": {"coordinates":[[[-122.39095354800003,37.617709746],[-122.390960452,37.617709746],[-122.390960452,37.61770425399999],[-122.39095354800003,37.61770425399999],[-122.39095354800003,37.617709746]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.390954,37.61771],[-122.39096,37.61771],[-122.39096,37.617704],[-122.390954,37.617704],[-122.390954,37.61771]]]}
 }

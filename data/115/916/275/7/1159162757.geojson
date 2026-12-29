@@ -11,8 +11,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384010,37.616513,-122.383720,37.617372",
-    "geom:latitude": 37.616942456274835,
-    "geom:longitude": -122.38386511802673,
+    "geom:latitude": 37.6169425,
+    "geom:longitude": -122.383865,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -60,7 +60,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1523296711,
-    "wof:geomhash": "4b334a4c4e5dafa051f52279dd651b95",
+    "wof:geomhash": "5f0a2fad6fec18a6d6d25e85b1be7da0",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -79,7 +79,7 @@
     ],
     "wof:id": 1159162757,
     "wof:label": "Buster, Kendall Topograph I and II",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Topograph I and II",
     "wof:parent_id": 1159157327,
     "wof:placetype": "venue",
@@ -96,10 +96,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38400995731355,
-    37.61651328658917,
-    -122.38372027873991,
-    37.6173716259605
+    -122.38401,
+    37.616513,
+    -122.38372,
+    37.617372
   ],
   "geometry": {"type":"MultiPoint","coordinates":[[-122.38401,37.617372],[-122.38372,37.616513]]}
 }

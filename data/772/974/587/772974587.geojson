@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.383393,37.615179,-122.383393,37.615179",
-    "geom:latitude": 37.61517901660707,
-    "geom:longitude": -122.3833930492401,
+    "geom:latitude": 37.615179,
+    "geom:longitude": -122.383393,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387349,
-    "wof:geomhash": "9ed92f9064804da00d63ea8348c010ff",
+    "wof:geomhash": "13c7e4b91165f2035f5a3e3c67695dfd",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -95,7 +95,7 @@
     ],
     "wof:id": 772974587,
     "wof:label": "Butterfield, Deborah Pohina",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Pohina",
     "wof:parent_id": 1159157323,
     "wof:placetype": "venue",
@@ -113,10 +113,10 @@
     ]
   },
   "bbox": [
-    -122.3833930492401,
-    37.61517901660707,
-    -122.3833930492401,
-    37.61517901660707
+    -122.383393,
+    37.615179,
+    -122.383393,
+    37.615179
   ],
   "geometry": {"type":"Point","coordinates":[-122.383393,37.615179]}
 }

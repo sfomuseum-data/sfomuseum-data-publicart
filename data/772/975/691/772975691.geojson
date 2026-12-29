@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.383908,37.617529,-122.383908,37.617529",
-    "geom:latitude": 37.61752884546471,
-    "geom:longitude": -122.38390803337097,
+    "geom:latitude": 37.617529,
+    "geom:longitude": -122.383908,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387385,
-    "wof:geomhash": "d7d3e5a014a95402191e16cdec47095f",
+    "wof:geomhash": "bb9026af475db427d0b4c5a093325313",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -95,7 +95,7 @@
     ],
     "wof:id": 772975691,
     "wof:label": "Smith, Hassel Metamorphosis",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Metamorphosis",
     "wof:parent_id": 1159157327,
     "wof:placetype": "venue",
@@ -113,10 +113,10 @@
     ]
   },
   "bbox": [
-    -122.38390803337097,
-    37.61752884546471,
-    -122.38390803337097,
-    37.61752884546471
+    -122.383908,
+    37.617529,
+    -122.383908,
+    37.617529
   ],
   "geometry": {"type":"Point","coordinates":[-122.383908,37.617529]}
 }

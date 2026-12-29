@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.382883,37.614839,-122.382883,37.614839",
-    "geom:latitude": 37.61483907138333,
-    "geom:longitude": -122.3828834295273,
+    "geom:latitude": 37.614839,
+    "geom:longitude": -122.382883,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -71,7 +71,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387373,
-    "wof:geomhash": "68a7847e42b87216435b71a6509ead2e",
+    "wof:geomhash": "b1aee21d7e945bb4948c81585ff4ca04",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -90,7 +90,7 @@
     ],
     "wof:id": 772975375,
     "wof:label": "Neri, Manuel Mujer Pegada, No. 4",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Mujer Pegada, No. 4",
     "wof:parent_id": 1159157323,
     "wof:placetype": "venue",
@@ -108,10 +108,10 @@
     ]
   },
   "bbox": [
-    -122.3828834295273,
-    37.61483907138333,
-    -122.3828834295273,
-    37.61483907138333
+    -122.382883,
+    37.614839,
+    -122.382883,
+    37.614839
   ],
   "geometry": {"type":"Point","coordinates":[-122.382883,37.614839]}
 }

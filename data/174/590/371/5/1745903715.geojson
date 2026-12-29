@@ -1,5 +1,5 @@
 {
-  "id": 1729829281,
+  "id": 1745903715,
   "type": "Feature",
   "properties": {
     "date:inception_lower": "2021-05-25",
@@ -69,7 +69,7 @@
     ],
     "wof:id": 1745903715,
     "wof:label": "Bird Plane House",
-    "wof:lastmodified": 1731979523,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Bird Plane House",
     "wof:parent_id": 102527513,
     "wof:placetype": "venue",
@@ -88,5 +88,5 @@
     -122.387164,
     37.614712
   ],
-  "geometry": {"coordinates":[-122.387164,37.614712],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.387164,37.614712]}
 }

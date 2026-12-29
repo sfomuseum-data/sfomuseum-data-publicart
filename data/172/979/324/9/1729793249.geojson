@@ -1,5 +1,5 @@
 {
-  "id": 1477873943,
+  "id": 1729793249,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,7 +14,7 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3244,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/four-sculptural-light-reflectors",
-    "geom:area": 3.791676756265138e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389388,37.615507,-122.389382,37.615513",
     "geom:latitude": 37.61551,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387350,
-    "wof:geomhash": "06c28c82d2b93bd76e2c581f7dd402ed",
+    "wof:geomhash": "dd9faeea2762ecf3966bff6ebeb2fdf9",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793249,
     "wof:label": "Carpenter, James Four Sculptural Light Reflectors",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Four Sculptural Light Reflectors",
     "wof:parent_id": 1729792679,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.38938845199999,
-    37.61550725400002,
-    -122.38938154800002,
-    37.61551274599998
+    -122.389388,
+    37.615507,
+    -122.389382,
+    37.615513
   ],
-  "geometry": {"coordinates":[[[-122.38938154800002,37.61551274599998],[-122.38938845199999,37.61551274599998],[-122.38938845199999,37.61550725400002],[-122.38938154800002,37.61550725400002],[-122.38938154800002,37.61551274599998]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.389382,37.615513],[-122.389388,37.615513],[-122.389388,37.615507],[-122.389382,37.615507],[-122.389382,37.615513]]]}
 }

@@ -1,5 +1,5 @@
 {
-  "id": 1477873991,
+  "id": 1745903721,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903721,
     "wof:label": "Baile!",
-    "wof:lastmodified": 1720821853,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Baile!",
     "wof:parent_id": 1763588433,
     "wof:placetype": "venue",
@@ -138,5 +138,5 @@
     -122.391659,
     37.617813
   ],
-  "geometry": {"coordinates":[-122.391659,37.617813],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.391659,37.617813]}
 }

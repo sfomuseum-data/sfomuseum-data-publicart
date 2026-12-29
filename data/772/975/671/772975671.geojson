@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.383355,37.615022,-122.383355,37.615022",
-    "geom:latitude": 37.61502179213425,
-    "geom:longitude": -122.38335549831389,
+    "geom:latitude": 37.615022,
+    "geom:longitude": -122.383355,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -70,7 +70,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387383,
-    "wof:geomhash": "70ed850762785af05f252d63f79e3dad",
+    "wof:geomhash": "d50ec9d66367665121007335eda62031",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -88,7 +88,7 @@
     ],
     "wof:id": 772975671,
     "wof:label": "Shaw, Richard Martha H",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Martha H",
     "wof:parent_id": 1159157317,
     "wof:placetype": "venue",
@@ -106,10 +106,10 @@
     ]
   },
   "bbox": [
-    -122.38335549831389,
-    37.61502179213425,
-    -122.38335549831389,
-    37.61502179213425
+    -122.383355,
+    37.615022,
+    -122.383355,
+    37.615022
   ],
   "geometry": {"type":"Point","coordinates":[-122.383355,37.615022]}
 }

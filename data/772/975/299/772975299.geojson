@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384402,37.619305,-122.384402,37.619305",
-    "geom:latitude": 37.61930497785245,
-    "geom:longitude": -122.3844015598297,
+    "geom:latitude": 37.619305,
+    "geom:longitude": -122.384402,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -81,7 +81,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387371,
-    "wof:geomhash": "48ab31dad821044179c83b4b3c232aea",
+    "wof:geomhash": "f9b48c6ba487b1db325dd9a79ae7581d",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -100,7 +100,7 @@
     ],
     "wof:id": 772975299,
     "wof:label": "Ángulos en Todas las Direcciones",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Ángulos en Todas las Direcciones",
     "wof:parent_id": 1159396267,
     "wof:placetype": "venue",
@@ -120,10 +120,10 @@
     ]
   },
   "bbox": [
-    -122.3844015598297,
-    37.61930497785245,
-    -122.3844015598297,
-    37.61930497785245
+    -122.384402,
+    37.619305,
+    -122.384402,
+    37.619305
   ],
   "geometry": {"type":"Point","coordinates":[-122.384402,37.619305]}
 }

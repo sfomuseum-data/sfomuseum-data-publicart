@@ -1,5 +1,5 @@
 {
-  "id": 1477873959,
+  "id": 1729793237,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,10 +14,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3256,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/shining-paths-san-franciscos-sister-cities",
-    "geom:area": 3.79167682672824e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.391400,37.617730,-122.391394,37.617736",
-    "geom:latitude": 37.61773299999999,
+    "geom:latitude": 37.617733,
     "geom:longitude": -122.39139700000001,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387354,
-    "wof:geomhash": "ac17e66b960ae6528b03a114a553bdcd",
+    "wof:geomhash": "0e4a49f0be8df4296ecee24b55027d02",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793237,
     "wof:label": "deSoto, Lewis Shining Paths: San Francisco’s Sister Cities",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Shining Paths: San Francisco’s Sister Cities",
     "wof:parent_id": 1729792643,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.39140045200003,
-    37.61773025399998,
-    -122.391393548,
-    37.617735745999994
+    -122.3914,
+    37.61773,
+    -122.391394,
+    37.617736
   ],
-  "geometry": {"coordinates":[[[-122.391393548,37.617735745999994],[-122.39140045200003,37.617735745999994],[-122.39140045200003,37.61773025399998],[-122.391393548,37.61773025399998],[-122.391393548,37.617735745999994]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.391394,37.617736],[-122.3914,37.617736],[-122.3914,37.61773],[-122.391394,37.61773],[-122.391394,37.617736]]]}
 }

@@ -1,5 +1,5 @@
 {
-  "id": 1477873997,
+  "id": 1729793121,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,10 +14,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 4881,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/great-transparents",
-    "geom:area": 3.791676756265138e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384388,37.617734,-122.384382,37.617740",
-    "geom:latitude": 37.617737000000005,
+    "geom:latitude": 37.617737,
     "geom:longitude": -122.38438500000001,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387373,
-    "wof:geomhash": "e0156f751d3d9f20ae1926ace26b7aa2",
+    "wof:geomhash": "76f2f3f18beeb88082c34339f593cf63",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793121,
     "wof:label": "Mullican, Lee The Great Transparents",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "The Great Transparents",
     "wof:parent_id": 1729792685,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.384388452,
-    37.61773425400003,
-    -122.38438154800002,
-    37.617739745999984
+    -122.384388,
+    37.617734,
+    -122.384382,
+    37.61774
   ],
-  "geometry": {"coordinates":[[[-122.38438154800002,37.617739745999984],[-122.384388452,37.617739745999984],[-122.384388452,37.61773425400003],[-122.38438154800002,37.61773425400003],[-122.38438154800002,37.617739745999984]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.384382,37.61774],[-122.384388,37.61774],[-122.384388,37.617734],[-122.384382,37.617734],[-122.384382,37.61774]]]}
 }

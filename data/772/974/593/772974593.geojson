@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389385,37.615510,-122.389385,37.615510",
-    "geom:latitude": 37.61551046170388,
-    "geom:longitude": -122.38938510417938,
+    "geom:latitude": 37.61551,
+    "geom:longitude": -122.389385,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387350,
-    "wof:geomhash": "d7fa96f7996f81492439aa258081c017",
+    "wof:geomhash": "b6f137f95c212e84d626dad6e805962a",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -95,7 +95,7 @@
     ],
     "wof:id": 772974593,
     "wof:label": "Carpenter, James Four Sculptural Light Reflectors",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Four Sculptural Light Reflectors",
     "wof:parent_id": 1159157335,
     "wof:placetype": "venue",
@@ -113,10 +113,10 @@
     ]
   },
   "bbox": [
-    -122.38938510417938,
-    37.61551046170388,
-    -122.38938510417938,
-    37.61551046170388
+    -122.389385,
+    37.61551,
+    -122.389385,
+    37.61551
   ],
   "geometry": {"type":"Point","coordinates":[-122.389385,37.61551]}
 }

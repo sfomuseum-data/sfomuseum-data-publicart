@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389648,37.620784,-122.389648,37.620784",
-    "geom:latitude": 37.62078363943563,
-    "geom:longitude": -122.38964796066283,
+    "geom:latitude": 37.620784,
+    "geom:longitude": -122.389648,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387392,
-    "wof:geomhash": "be7c45e98a56eb0449d954f1fb972df7",
+    "wof:geomhash": "b78f182fb1f7b032d30b85a109c98f95",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -95,7 +95,7 @@
     ],
     "wof:id": 772975839,
     "wof:label": "Wiley, William Void",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Void",
     "wof:parent_id": 1159396301,
     "wof:placetype": "venue",
@@ -113,10 +113,10 @@
     ]
   },
   "bbox": [
-    -122.38964796066283,
-    37.62078363943563,
-    -122.38964796066283,
-    37.62078363943563
+    -122.389648,
+    37.620784,
+    -122.389648,
+    37.620784
   ],
   "geometry": {"type":"Point","coordinates":[-122.389648,37.620784]}
 }

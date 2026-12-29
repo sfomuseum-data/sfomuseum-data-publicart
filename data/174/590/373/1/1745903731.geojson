@@ -1,5 +1,5 @@
 {
-  "id": 1477873911,
+  "id": 1745903731,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -97,7 +97,7 @@
     ],
     "wof:id": 1745903731,
     "wof:label": "Buster, Kendall Topograph I and II",
-    "wof:lastmodified": 1720821983,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Topograph I and II",
     "wof:parent_id": 1763588171,
     "wof:placetype": "venue",
@@ -119,5 +119,5 @@
     -122.383865,
     37.616942
   ],
-  "geometry": {"coordinates":[-122.383865,37.616942],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.383865,37.616942]}
 }

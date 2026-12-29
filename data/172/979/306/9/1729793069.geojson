@@ -1,5 +1,5 @@
 {
-  "id": 1477874021,
+  "id": 1729793069,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,10 +14,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3306,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/stacking-stones",
-    "geom:area": 3.79167682672824e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.383882,37.616064,-122.383876,37.616070",
-    "geom:latitude": 37.61606699999999,
+    "geom:latitude": 37.616067,
     "geom:longitude": -122.38387900000001,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387370,
-    "wof:geomhash": "c6e0efe926fe727fd2b89cead438f224",
+    "wof:geomhash": "6006995696ea74004cdd46baed0c9a21",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793069,
     "wof:label": "Kunishima, Seiji Stacking Stones",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Stacking Stones",
     "wof:parent_id": 1729792433,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.38388245200002,
-    37.61606425399998,
-    -122.38387554799999,
-    37.616069745999994
+    -122.383882,
+    37.616064,
+    -122.383876,
+    37.61607
   ],
-  "geometry": {"coordinates":[[[-122.38387554799999,37.616069745999994],[-122.38388245200002,37.616069745999994],[-122.38388245200002,37.61606425399998],[-122.38387554799999,37.61606425399998],[-122.38387554799999,37.616069745999994]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.383876,37.61607],[-122.383882,37.61607],[-122.383882,37.616064],[-122.383876,37.616064],[-122.383876,37.61607]]]}
 }
