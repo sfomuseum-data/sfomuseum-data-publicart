@@ -1,5 +1,5 @@
 {
-  "id": 1477873923,
+  "id": 1745903759,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -98,7 +98,7 @@
     ],
     "wof:id": 1745903759,
     "wof:label": "Voyage",
-    "wof:lastmodified": 1720822009,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Voyage",
     "wof:parent_id": 1763588165,
     "wof:placetype": "venue",
@@ -120,5 +120,5 @@
     -122.38401,
     37.615819
   ],
-  "geometry": {"coordinates":[-122.38401,37.615819],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.38401,37.615819]}
 }

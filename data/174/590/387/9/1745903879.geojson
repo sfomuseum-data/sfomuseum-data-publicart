@@ -1,5 +1,5 @@
 {
-  "id": 1477873927,
+  "id": 1745903879,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -13,8 +13,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.385988,37.618570,-122.385988,37.618570",
-    "geom:latitude": 37.618570047784075,
-    "geom:longitude": -122.38598799067485,
+    "geom:latitude": 37.61857,
+    "geom:longitude": -122.385988,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "E",
     "millsfield:wayfinding_kind": "T3",
@@ -68,7 +68,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1523296716,
-    "wof:geomhash": "565e9587f9a50e7d2151da00e1f46d41",
+    "wof:geomhash": "c10376c0a1dceae3bf50af3ad084d63b",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -97,7 +97,7 @@
     ],
     "wof:id": 1745903879,
     "wof:label": "Everywhere All At Once",
-    "wof:lastmodified": 1720821804,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Everywhere All At Once",
     "wof:parent_id": 1763588363,
     "wof:placetype": "venue",
@@ -114,10 +114,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38598799067485,
-    37.618570047784075,
-    -122.38598799067485,
-    37.618570047784075
+    -122.385988,
+    37.61857,
+    -122.385988,
+    37.61857
   ],
-  "geometry": {"coordinates":[-122.38598799067485,37.618570047784075],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.385988,37.61857]}
 }

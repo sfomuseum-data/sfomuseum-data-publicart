@@ -1,5 +1,5 @@
 {
-  "id": 1495165719,
+  "id": 1745903821,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.385031,37.612355,-122.385031,37.612355",
-    "geom:latitude": 37.612355046022245,
-    "geom:longitude": -122.38503132755525,
+    "geom:latitude": 37.612355,
+    "geom:longitude": -122.385031,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "B",
     "millsfield:wayfinding_kind": "HMT1",
@@ -61,7 +61,7 @@
     },
     "wof:country": "US",
     "wof:created": 1571259886,
-    "wof:geomhash": "fcc47fe1891b39f1d617400fb25d6b54",
+    "wof:geomhash": "0081e27e516392681da5a3289fff6925",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -90,7 +90,7 @@
     ],
     "wof:id": 1745903821,
     "wof:label": "The Author and Her Story",
-    "wof:lastmodified": 1720821926,
+    "wof:lastmodified": 1798585423,
     "wof:name": "The Author and Her Story",
     "wof:parent_id": 1763588177,
     "wof:placetype": "venue",
@@ -107,10 +107,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38503132755525,
-    37.612355046022245,
-    -122.38503132755525,
-    37.612355046022245
+    -122.385031,
+    37.612355,
+    -122.385031,
+    37.612355
   ],
-  "geometry": {"coordinates":[-122.38503132755525,37.612355046022245],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.385031,37.612355]}
 }

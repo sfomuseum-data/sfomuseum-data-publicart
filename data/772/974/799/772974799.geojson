@@ -15,8 +15,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.381870,37.617554,-122.381870,37.617554",
-    "geom:latitude": 37.61755434048812,
-    "geom:longitude": -122.38186955451964,
+    "geom:latitude": 37.617554,
+    "geom:longitude": -122.38187,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -63,7 +63,8 @@
       102087579,
       1159157271,
       1159396121,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:brand_id": 1125159427,
     "wof:breaches": [],
@@ -76,7 +77,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387356,
-    "wof:geomhash": "7b9bdd68aedfab8c0b17fea09f2825f8",
+    "wof:geomhash": "d4bc9b9bfac73359e131e7965b2e71d5",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -87,6 +88,7 @@
         "county_id": 102087579,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "venue_id": 772974799,
         "wing_id": 1159396121
@@ -94,7 +96,7 @@
     ],
     "wof:id": 772974799,
     "wof:label": "Dill, Laddie John Untitled",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Untitled",
     "wof:parent_id": 1159396181,
     "wof:placetype": "venue",
@@ -112,10 +114,10 @@
     ]
   },
   "bbox": [
-    -122.38186955451964,
-    37.61755434048812,
-    -122.38186955451964,
-    37.61755434048812
+    -122.38187,
+    37.617554,
+    -122.38187,
+    37.617554
   ],
-  "geometry": {"coordinates":[-122.38186955451964,37.61755434048812],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.38187,37.617554]}
 }

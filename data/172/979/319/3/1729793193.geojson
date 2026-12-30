@@ -1,5 +1,5 @@
 {
-  "id": 1477874041,
+  "id": 1729793193,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,10 +14,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3291,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/welcome",
-    "geom:area": 3.79167682672824e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389833,37.617097,-122.389827,37.617103",
-    "geom:latitude": 37.61709999999999,
+    "geom:latitude": 37.6171,
     "geom:longitude": -122.38982999999999,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387367,
-    "wof:geomhash": "539d9210c314bbd18d62de8020bc7853",
+    "wof:geomhash": "25753697c71fb87ed771ceec8e2d4ca4",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793193,
     "wof:label": "Hung, Su-Chen Welcome",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Welcome",
     "wof:parent_id": 1729792643,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.389833452,
-    37.61709725399999,
-    -122.38982654799997,
-    37.617102746
+    -122.389833,
+    37.617097,
+    -122.389827,
+    37.617103
   ],
-  "geometry": {"coordinates":[[[-122.38982654799997,37.617102746],[-122.389833452,37.617102746],[-122.389833452,37.61709725399999],[-122.38982654799997,37.61709725399999],[-122.38982654799997,37.617102746]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.389827,37.617103],[-122.389833,37.617103],[-122.389833,37.617097],[-122.389827,37.617097],[-122.389827,37.617103]]]}
 }

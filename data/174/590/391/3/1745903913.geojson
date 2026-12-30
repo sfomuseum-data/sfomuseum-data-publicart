@@ -1,5 +1,5 @@
 {
-  "id": 1477874075,
+  "id": 1745903913,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -17,8 +17,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384455,37.619058,-122.384455,37.619058",
-    "geom:latitude": 37.61905801686988,
-    "geom:longitude": -122.38445450861941,
+    "geom:latitude": 37.619058,
+    "geom:longitude": -122.384455,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "E",
     "millsfield:wayfinding_kind": "T3",
@@ -89,7 +89,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387371,
-    "wof:geomhash": "115e93d5a3eff5bddb231701f01b043e",
+    "wof:geomhash": "6efe2003bbf06f950d32ba28644e7911",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -118,7 +118,7 @@
     ],
     "wof:id": 1745903913,
     "wof:label": "Ángulos en Todas las Direcciones",
-    "wof:lastmodified": 1720821802,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Ángulos en Todas las Direcciones",
     "wof:parent_id": 1763588335,
     "wof:placetype": "venue",
@@ -138,10 +138,10 @@
     ]
   },
   "bbox": [
-    -122.38445450861941,
-    37.61905801686988,
-    -122.38445450861941,
-    37.61905801686988
+    -122.384455,
+    37.619058,
+    -122.384455,
+    37.619058
   ],
-  "geometry": {"coordinates":[-122.38445450861941,37.61905801686988],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384455,37.619058]}
 }

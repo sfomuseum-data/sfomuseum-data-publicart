@@ -1,5 +1,5 @@
 {
-  "id": 1477874003,
+  "id": 1745903779,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903779,
     "wof:label": "Katano, Marc Greeting A Totem",
-    "wof:lastmodified": 1720822011,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Greeting A Totem",
     "wof:parent_id": 1763588165,
     "wof:placetype": "venue",
@@ -138,5 +138,5 @@
     -122.383752,
     37.61624
   ],
-  "geometry": {"coordinates":[-122.383752,37.61624],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.383752,37.61624]}
 }

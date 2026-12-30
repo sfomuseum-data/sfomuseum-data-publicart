@@ -1,5 +1,5 @@
 {
-  "id": 1477874001,
+  "id": 1729793161,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,7 +14,7 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3304,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/torso",
-    "geom:area": 3.791676756265138e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.383487,37.616362,-122.383481,37.616368",
     "geom:latitude": 37.616365,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387368,
-    "wof:geomhash": "1a372db520aff4b7fea33253d4af256b",
+    "wof:geomhash": "93527ce239057d18330054b23d4d0bf9",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793161,
     "wof:label": "Katano, Marc Torso",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Torso",
     "wof:parent_id": 1729792433,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.383487452,
-    37.61636225400002,
-    -122.38348054800002,
-    37.61636774599998
+    -122.383487,
+    37.616362,
+    -122.383481,
+    37.616368
   ],
-  "geometry": {"coordinates":[[[-122.38348054800002,37.61636774599998],[-122.383487452,37.61636774599998],[-122.383487452,37.61636225400002],[-122.38348054800002,37.61636225400002],[-122.38348054800002,37.61636774599998]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.383481,37.616368],[-122.383487,37.616368],[-122.383487,37.616362],[-122.383481,37.616362],[-122.383481,37.616368]]]}
 }

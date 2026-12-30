@@ -1,5 +1,5 @@
 {
-  "id": 1477874049,
+  "id": 1745903755,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -111,7 +111,7 @@
     ],
     "wof:id": 1745903755,
     "wof:label": "Martin, Vance Untitled",
-    "wof:lastmodified": 1720822008,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Untitled",
     "wof:parent_id": 1763588165,
     "wof:placetype": "venue",
@@ -136,5 +136,5 @@
     -122.384576,
     37.617644
   ],
-  "geometry": {"coordinates":[-122.384576,37.617644],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384576,37.617644]}
 }

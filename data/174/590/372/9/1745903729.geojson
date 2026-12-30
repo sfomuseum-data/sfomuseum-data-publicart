@@ -1,5 +1,5 @@
 {
-  "id": 1477873945,
+  "id": 1745903729,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -109,7 +109,7 @@
     ],
     "wof:id": 1745903729,
     "wof:label": "DeSoto, Lewis On The Air",
-    "wof:lastmodified": 1731979523,
+    "wof:lastmodified": 1798585423,
     "wof:name": "On The Air",
     "wof:parent_id": 1745882445,
     "wof:placetype": "venue",
@@ -132,5 +132,5 @@
     -122.389777,
     37.615464
   ],
-  "geometry": {"coordinates":[-122.389777,37.615464],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389777,37.615464]}
 }

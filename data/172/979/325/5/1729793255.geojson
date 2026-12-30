@@ -1,5 +1,5 @@
 {
-  "id": 1477874075,
+  "id": 1729793255,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,7 +14,7 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 5267,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/angulos-en-todas-las-direcciones",
-    "geom:area": 3.79167682672824e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384405,37.619302,-122.384399,37.619308",
     "geom:latitude": 37.619305,
@@ -81,7 +81,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387371,
-    "wof:geomhash": "f2714e6a9128dc04866245e8bdc0389b",
+    "wof:geomhash": "7069d369208dba77a2d98f123a8f77a3",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -110,7 +110,7 @@
     ],
     "wof:id": 1729793255,
     "wof:label": "Ángulos en Todas las Direcciones",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Ángulos en Todas las Direcciones",
     "wof:parent_id": 1729792551,
     "wof:placetype": "venue",
@@ -130,10 +130,10 @@
     ]
   },
   "bbox": [
-    -122.38440545200001,
-    37.61930225399999,
-    -122.38439854799998,
-    37.619307746000004
+    -122.384405,
+    37.619302,
+    -122.384399,
+    37.619308
   ],
-  "geometry": {"coordinates":[[[-122.38439854799998,37.619307746000004],[-122.38440545200001,37.619307746000004],[-122.38440545200001,37.61930225399999],[-122.38439854799998,37.61930225399999],[-122.38439854799998,37.619307746000004]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.384399,37.619308],[-122.384405,37.619308],[-122.384405,37.619302],[-122.384399,37.619302],[-122.384399,37.619308]]]}
 }

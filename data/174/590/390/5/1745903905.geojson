@@ -1,5 +1,5 @@
 {
-  "id": 1495165721,
+  "id": 1745903905,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.385310,37.611939,-122.385310,37.611939",
-    "geom:latitude": 37.61193926510839,
-    "geom:longitude": -122.38531013828955,
+    "geom:latitude": 37.611939,
+    "geom:longitude": -122.38531,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "B",
     "millsfield:wayfinding_kind": "HMT1",
@@ -62,7 +62,7 @@
     },
     "wof:country": "US",
     "wof:created": 1571259886,
-    "wof:geomhash": "d3e64e66404312f0fa7d0c84c23d12e2",
+    "wof:geomhash": "2a2b132f03972caa1f132b5eb3095f72",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -91,7 +91,7 @@
     ],
     "wof:id": 1745903905,
     "wof:label": "Hyper-Natural Bay Area",
-    "wof:lastmodified": 1720821932,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Hyper-Natural Bay Area",
     "wof:parent_id": 1763588177,
     "wof:placetype": "venue",
@@ -108,10 +108,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38531013828955,
-    37.61193926510839,
-    -122.38531013828955,
-    37.61193926510839
+    -122.38531,
+    37.611939,
+    -122.38531,
+    37.611939
   ],
-  "geometry": {"coordinates":[-122.38531013828955,37.61193926510839],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.38531,37.611939]}
 }

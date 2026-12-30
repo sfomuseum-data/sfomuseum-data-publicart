@@ -9,12 +9,12 @@
     "flysfo:url": "",
     "geom:area": 0,
     "geom:bbox": "-122.385994,37.610762,-122.385994,37.610762",
-    "geom:latitude": 37.61076159654855,
-    "geom:longitude": -122.38599386051912,
+    "geom:latitude": 37.610762,
+    "geom:longitude": -122.385994,
     "millsfield:wayfinding_detail": "B",
     "millsfield:wayfinding_kind": "HMT1",
     "millsfield:waypoint_id": [],
-    "mz:is_current": 1,
+    "mz:is_current": 0,
     "sfac:accession_id": "2018.63",
     "sfo:level": 2,
     "sfomuseum:artist_dates": "b. 1962",
@@ -47,7 +47,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1731958702,
-    "wof:geomhash": "40f760bceb53b5b159173bf728e73f90",
+    "wof:geomhash": "175436f77eba8fae222be8eb5374051a",
     "wof:hierarchy": [
       {
         "building_id": 1947304067,
@@ -76,7 +76,7 @@
     ],
     "wof:id": 1947304331,
     "wof:label": "Orion",
-    "wof:lastmodified": 1733525209,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Orion",
     "wof:parent_id": 1947304261,
     "wof:placetype": "venue",
@@ -92,10 +92,10 @@
     ]
   },
   "bbox": [
-    -122.38599386051912,
-    37.61076159654855,
-    -122.38599386051912,
-    37.61076159654855
+    -122.385994,
+    37.610762,
+    -122.385994,
+    37.610762
   ],
-  "geometry": {"coordinates":[-122.38599386051912,37.61076159654855],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.385994,37.610762]}
 }

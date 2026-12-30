@@ -1,5 +1,5 @@
 {
-  "id": 1477873983,
+  "id": 1745903863,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903863,
     "wof:label": "Acconci, Vito Two Wings for Wall and Person",
-    "wof:lastmodified": 1720821810,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Two Wings for Wall and Person",
     "wof:parent_id": 1763588365,
     "wof:placetype": "venue",
@@ -138,5 +138,5 @@
     -122.387644,
     37.617521
   ],
-  "geometry": {"coordinates":[-122.387644,37.617521],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.387644,37.617521]}
 }

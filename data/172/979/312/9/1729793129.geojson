@@ -1,5 +1,5 @@
 {
-  "id": 1477874067,
+  "id": 1729793129,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,7 +14,7 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3295,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/flight-patterns",
-    "geom:area": 3.791676787483543e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384292,37.615461,-122.384286,37.615467",
     "geom:latitude": 37.615464,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387369,
-    "wof:geomhash": "da7370b2722f084202eb8f0ef9705f7c",
+    "wof:geomhash": "5b61ceac7494e0063f9460fffb33f2dc",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793129,
     "wof:label": "Flight Patterns",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Flight Patterns",
     "wof:parent_id": 1729792695,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.38429245200001,
-    37.615461254000024,
-    -122.38428554799998,
-    37.61546674599998
+    -122.384292,
+    37.615461,
+    -122.384286,
+    37.615467
   ],
-  "geometry": {"coordinates":[[[-122.38428554799998,37.61546674599998],[-122.38429245200001,37.61546674599998],[-122.38429245200001,37.615461254000024],[-122.38428554799998,37.615461254000024],[-122.38428554799998,37.61546674599998]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.384286,37.615467],[-122.384292,37.615467],[-122.384292,37.615461],[-122.384286,37.615461],[-122.384286,37.615467]]]}
 }

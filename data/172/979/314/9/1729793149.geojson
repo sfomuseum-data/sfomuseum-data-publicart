@@ -1,5 +1,5 @@
 {
-  "id": 1477873961,
+  "id": 1729793149,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,10 +14,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3339,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/bird-technology",
-    "geom:area": 3.791676795509834e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.393063,37.618605,-122.393057,37.618611",
-    "geom:latitude": 37.618607999999995,
+    "geom:latitude": 37.618608,
     "geom:longitude": -122.39305999999999,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387360,
-    "wof:geomhash": "3b1329d94497fe1270251bb498e88fd6",
+    "wof:geomhash": "7c5875dfa3b8ae6a57d3b907122a9e82",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793149,
     "wof:label": "Bird Technology",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Bird Technology",
     "wof:parent_id": 1729792643,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.39306345199998,
-    37.61860525399999,
-    -122.393056548,
-    37.618610746
+    -122.393063,
+    37.618605,
+    -122.393057,
+    37.618611
   ],
-  "geometry": {"coordinates":[[[-122.393056548,37.618610746],[-122.39306345199998,37.618610746],[-122.39306345199998,37.61860525399999],[-122.393056548,37.61860525399999],[-122.393056548,37.618610746]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.393057,37.618611],[-122.393063,37.618611],[-122.393063,37.618605],[-122.393057,37.618605],[-122.393057,37.618611]]]}
 }

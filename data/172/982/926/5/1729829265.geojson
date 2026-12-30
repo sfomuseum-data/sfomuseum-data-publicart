@@ -1,5 +1,5 @@
 {
-  "id": 1360702199,
+  "id": 1729829265,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,11 +14,11 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": "",
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/pond-golden-gate-park",
-    "geom:area": 3.792367188206016e-11,
+    "geom:area": 3.4999999993797246e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.383552,37.617649,-122.383545,37.617654",
-    "geom:latitude": 37.617651633499975,
-    "geom:longitude": -122.383548652,
+    "geom:latitude": 37.6176515,
+    "geom:longitude": -122.38354849999999,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387338,
-    "wof:geomhash": "b3ea99db02fdc9e1c89853b8296f45a4",
+    "wof:geomhash": "1df77bcb8b5d579a1a2f16d7dae4b247",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729829265,
     "wof:label": "Adams, Mark Pond in Golden Gate Park",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Pond in Golden Gate Park",
     "wof:parent_id": 1729792433,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.38355210399999,
-    37.61764888699997,
-    -122.38354520000001,
-    37.617654379999976
+    -122.383552,
+    37.617649,
+    -122.383545,
+    37.617654
   ],
-  "geometry": {"coordinates":[[[-122.38354520000001,37.617654379999976],[-122.38355210399999,37.617654379999976],[-122.38355210399999,37.61764888699997],[-122.38354520000001,37.61764888699997],[-122.38354520000001,37.617654379999976]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.383545,37.617654],[-122.383552,37.617654],[-122.383552,37.617649],[-122.383545,37.617649],[-122.383545,37.617654]]]}
 }

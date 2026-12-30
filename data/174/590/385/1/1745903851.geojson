@@ -1,5 +1,5 @@
 {
-  "id": 1477873939,
+  "id": 1745903851,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -13,8 +13,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.381063,37.617197,-122.381063,37.617197",
-    "geom:latitude": 37.617196912106614,
-    "geom:longitude": -122.38106326424501,
+    "geom:latitude": 37.617197,
+    "geom:longitude": -122.381063,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "D",
     "millsfield:wayfinding_kind": "T2",
@@ -68,7 +68,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1523296712,
-    "wof:geomhash": "836de2b9f851b742cb980e14f5706645",
+    "wof:geomhash": "6492bf59a1ba9233371c589143439696",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -97,7 +97,7 @@
     ],
     "wof:id": 1745903851,
     "wof:label": "Kitundu, Walter Bay Area Bird Encounters",
-    "wof:lastmodified": 1720821968,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Bay Area Bird Encounters",
     "wof:parent_id": 1763588125,
     "wof:placetype": "venue",
@@ -114,10 +114,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38106326424501,
-    37.617196912106614,
-    -122.38106326424501,
-    37.617196912106614
+    -122.381063,
+    37.617197,
+    -122.381063,
+    37.617197
   ],
-  "geometry": {"coordinates":[-122.38106326424501,37.617196912106614],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.381063,37.617197]}
 }

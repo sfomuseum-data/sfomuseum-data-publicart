@@ -1,5 +1,5 @@
 {
-  "id": 1360702205,
+  "id": 1745903703,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903703,
     "wof:label": "Pomodoro, Arnaldo Cilindro Constuito",
-    "wof:lastmodified": 1720822008,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Cilindro Constuito",
     "wof:parent_id": 1763588165,
     "wof:placetype": "venue",
@@ -138,5 +138,5 @@
     -122.383884,
     37.615923
   ],
-  "geometry": {"coordinates":[-122.383884,37.615923],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.383884,37.615923]}
 }

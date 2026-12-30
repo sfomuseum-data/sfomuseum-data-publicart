@@ -1,5 +1,5 @@
 {
-  "id": 1477873991,
+  "id": 1729793099,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,7 +14,7 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3287,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/baile",
-    "geom:area": 3.791676787483543e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.392419,37.618163,-122.392413,37.618169",
     "geom:latitude": 37.618166,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387360,
-    "wof:geomhash": "63b5bb4bc935ed00657ee9ca9ced00aa",
+    "wof:geomhash": "67a6a6ce65300e7ffcec6e716d2953ba",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793099,
     "wof:label": "Baile!",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Baile!",
     "wof:parent_id": 1729792643,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.39241945200001,
-    37.618163254000024,
-    -122.39241254799998,
-    37.61816874599998
+    -122.392419,
+    37.618163,
+    -122.392413,
+    37.618169
   ],
-  "geometry": {"coordinates":[[[-122.39241254799998,37.61816874599998],[-122.39241945200001,37.61816874599998],[-122.39241945200001,37.618163254000024],[-122.39241254799998,37.618163254000024],[-122.39241254799998,37.61816874599998]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.392413,37.618169],[-122.392419,37.618169],[-122.392419,37.618163],[-122.392413,37.618163],[-122.392413,37.618169]]]}
 }

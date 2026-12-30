@@ -1,5 +1,5 @@
 {
-  "id": 1477873973,
+  "id": 1745903875,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -114,7 +114,7 @@
     ],
     "wof:id": 1745903875,
     "wof:label": "Francis, Sam Untitled",
-    "wof:lastmodified": 1720821786,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Untitled",
     "wof:parent_id": 1763588271,
     "wof:placetype": "venue",
@@ -139,5 +139,5 @@
     -122.388763,
     37.620467
   ],
-  "geometry": {"coordinates":[-122.388763,37.620467],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.388763,37.620467]}
 }

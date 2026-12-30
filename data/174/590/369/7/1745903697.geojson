@@ -1,5 +1,5 @@
 {
-  "id": 1477873975,
+  "id": 1745903697,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -17,8 +17,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384772,37.618476,-122.384772,37.618476",
-    "geom:latitude": 37.61847560889044,
-    "geom:longitude": -122.38477161093253,
+    "geom:latitude": 37.618476,
+    "geom:longitude": -122.384772,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "E",
     "millsfield:wayfinding_kind": "T3",
@@ -84,7 +84,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387340,
-    "wof:geomhash": "133b399593672deb01cb7e2513591590",
+    "wof:geomhash": "08afe7e374a28fdfa5087a3cbae2de82",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903697,
     "wof:label": "Bechtle, Robert San Francisco Nova",
-    "wof:lastmodified": 1720821796,
+    "wof:lastmodified": 1798585423,
     "wof:name": "San Francisco Nova",
     "wof:parent_id": 1763588335,
     "wof:placetype": "venue",
@@ -133,10 +133,10 @@
     ]
   },
   "bbox": [
-    -122.38477161093253,
-    37.61847560889044,
-    -122.38477161093253,
-    37.61847560889044
+    -122.384772,
+    37.618476,
+    -122.384772,
+    37.618476
   ],
-  "geometry": {"coordinates":[-122.38477161093253,37.61847560889044],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384772,37.618476]}
 }

@@ -1,5 +1,5 @@
 {
-  "id": 1477874019,
+  "id": 1729793243,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,10 +14,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3319,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/17-december-1903",
-    "geom:area": 3.791676795509834e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384480,37.617598,-122.384474,37.617604",
-    "geom:latitude": 37.61760099999998,
+    "geom:latitude": 37.617601,
     "geom:longitude": -122.384477,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387363,
-    "wof:geomhash": "763c8b569ecceb8b2686325f6c26e11e",
+    "wof:geomhash": "fdb5c9b631a3e519179557bb596857cf",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793243,
     "wof:label": "Hedrick, Wally 17 December 1903",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "17 December 1903",
     "wof:parent_id": 1729792433,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.38448045199999,
-    37.61759825399997,
-    -122.38447354800002,
-    37.617603745999986
+    -122.38448,
+    37.617598,
+    -122.384474,
+    37.617604
   ],
-  "geometry": {"coordinates":[[[-122.38447354800002,37.617603745999986],[-122.38448045199999,37.617603745999986],[-122.38448045199999,37.61759825399997],[-122.38447354800002,37.61759825399997],[-122.38447354800002,37.617603745999986]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.384474,37.617604],[-122.38448,37.617604],[-122.38448,37.617598],[-122.384474,37.617598],[-122.384474,37.617604]]]}
 }

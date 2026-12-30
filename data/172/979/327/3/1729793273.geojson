@@ -1,5 +1,5 @@
 {
-  "id": 1477874077,
+  "id": 1729793273,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,10 +14,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 4939,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/you-were-heaven",
-    "geom:area": 3.791676795509834e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389903,37.612114,-122.389897,37.612120",
-    "geom:latitude": 37.61211700000001,
+    "geom:latitude": 37.612117,
     "geom:longitude": -122.38990000000001,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387377,
-    "wof:geomhash": "e8ec61eb2f6a561022df2d26e9d34cf0",
+    "wof:geomhash": "37f9ddb14a9f9bb6c245541c51fec654",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793273,
     "wof:label": "Preston, Ann You Were in Heaven",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "You Were in Heaven",
     "wof:parent_id": 1729792581,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.389903452,
-    37.612114254000005,
-    -122.38989654800002,
-    37.61211974600002
+    -122.389903,
+    37.612114,
+    -122.389897,
+    37.61212
   ],
-  "geometry": {"coordinates":[[[-122.38989654800002,37.61211974600002],[-122.389903452,37.61211974600002],[-122.389903452,37.612114254000005],[-122.38989654800002,37.612114254000005],[-122.38989654800002,37.61211974600002]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.389897,37.61212],[-122.389903,37.61212],[-122.389903,37.612114],[-122.389897,37.612114],[-122.389897,37.61212]]]}
 }

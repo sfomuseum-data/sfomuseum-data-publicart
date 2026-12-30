@@ -1,5 +1,5 @@
 {
-  "id": 1495165695,
+  "id": 1745903927,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384982,37.612259,-122.384982,37.612259",
-    "geom:latitude": 37.61225930530096,
-    "geom:longitude": -122.38498216321618,
+    "geom:latitude": 37.612259,
+    "geom:longitude": -122.384982,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "B",
     "millsfield:wayfinding_kind": "HMT1",
@@ -62,7 +62,7 @@
     },
     "wof:country": "US",
     "wof:created": 1571259882,
-    "wof:geomhash": "66c6d571c8efa429a98075bc024e6e89",
+    "wof:geomhash": "83f67e86e5ab95b74de396618d3a38b1",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -91,7 +91,7 @@
     ],
     "wof:id": 1745903927,
     "wof:label": "Survival Through Figurization (white)",
-    "wof:lastmodified": 1720821931,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Survival Through Figurization (white)",
     "wof:parent_id": 1763588177,
     "wof:placetype": "venue",
@@ -108,10 +108,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38498216321618,
-    37.61225930530096,
-    -122.38498216321618,
-    37.61225930530096
+    -122.384982,
+    37.612259,
+    -122.384982,
+    37.612259
   ],
-  "geometry": {"coordinates":[-122.38498216321618,37.61225930530096],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384982,37.612259]}
 }

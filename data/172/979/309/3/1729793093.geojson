@@ -1,5 +1,5 @@
 {
-  "id": 1477873937,
+  "id": 1729793093,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-05-25",
@@ -10,10 +10,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 21550,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/new-generation",
-    "geom:area": 3.79167682672824e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.386636,37.618359,-122.386630,37.618365",
-    "geom:latitude": 37.61836199999999,
+    "geom:latitude": 37.618362,
     "geom:longitude": -122.38663299999999,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -60,7 +60,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1523296715,
-    "wof:geomhash": "fc2529792078ea02acd969a60ea07b92",
+    "wof:geomhash": "ed94e716eb26f5611c262d5c00c411c1",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -89,7 +89,7 @@
     ],
     "wof:id": 1729793093,
     "wof:label": "New Generation",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "New Generation",
     "wof:parent_id": 1729792577,
     "wof:placetype": "venue",
@@ -106,10 +106,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.386636452,
-    37.618359253999984,
-    -122.38662954799997,
-    37.618364746
+    -122.386636,
+    37.618359,
+    -122.38663,
+    37.618365
   ],
-  "geometry": {"coordinates":[[[-122.38662954799997,37.618364746],[-122.386636452,37.618364746],[-122.386636452,37.618359253999984],[-122.38662954799997,37.618359253999984],[-122.38662954799997,37.618364746]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.38663,37.618365],[-122.386636,37.618365],[-122.386636,37.618359],[-122.38663,37.618359],[-122.38663,37.618365]]]}
 }

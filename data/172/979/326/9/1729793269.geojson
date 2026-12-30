@@ -1,5 +1,5 @@
 {
-  "id": 1477873931,
+  "id": 1729793269,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-05-25",
@@ -10,11 +10,11 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 5268,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/sky",
-    "geom:area": 3.791676795509834e-11,
+    "geom:area": 3.60000000313803e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384093,37.619395,-122.384087,37.619401",
-    "geom:latitude": 37.61939799999999,
-    "geom:longitude": -122.38409000000001,
+    "geom:latitude": 37.619398000000004,
+    "geom:longitude": -122.38408999999999,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -60,7 +60,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1523296716,
-    "wof:geomhash": "12fd14b2c1131844b9060e759c347a0e",
+    "wof:geomhash": "9aa700d8b75ccc30d8ca498af1343a65",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -89,7 +89,7 @@
     ],
     "wof:id": 1729793269,
     "wof:label": "Merge Conceptual Design Sky",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Sky",
     "wof:parent_id": 1729792551,
     "wof:placetype": "venue",
@@ -106,10 +106,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.384093452,
-    37.61939525399998,
-    -122.38408654800003,
-    37.619400746
+    -122.384093,
+    37.619395,
+    -122.384087,
+    37.619401
   ],
-  "geometry": {"coordinates":[[[-122.38408654800003,37.619400746],[-122.384093452,37.619400746],[-122.384093452,37.61939525399998],[-122.38408654800003,37.61939525399998],[-122.38408654800003,37.619400746]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.384087,37.619401],[-122.384093,37.619401],[-122.384093,37.619395],[-122.384087,37.619395],[-122.384087,37.619401]]]}
 }

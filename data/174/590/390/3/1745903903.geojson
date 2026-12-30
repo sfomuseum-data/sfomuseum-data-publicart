@@ -1,5 +1,5 @@
 {
-  "id": 1477873921,
+  "id": 1745903903,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2023-01-01",
@@ -92,7 +92,7 @@
     ],
     "wof:id": 1745903903,
     "wof:label": "High Heels for Going to Heaven ",
-    "wof:lastmodified": 1721234656,
+    "wof:lastmodified": 1798585423,
     "wof:name": "High Heels for Going to Heaven ",
     "wof:parent_id": 1763588233,
     "wof:placetype": "venue",
@@ -114,5 +114,5 @@
     -122.383767,
     37.615488
   ],
-  "geometry": {"coordinates":[-122.383767,37.615488],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.383767,37.615488]}
 }

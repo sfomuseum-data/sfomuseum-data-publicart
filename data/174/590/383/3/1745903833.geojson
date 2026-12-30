@@ -1,5 +1,5 @@
 {
-  "id": 1477873997,
+  "id": 1745903833,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903833,
     "wof:label": "Mullican, Lee The Great Transparents",
-    "wof:lastmodified": 1720822013,
+    "wof:lastmodified": 1798585423,
     "wof:name": "The Great Transparents",
     "wof:parent_id": 1763588165,
     "wof:placetype": "venue",
@@ -138,5 +138,5 @@
     -122.384337,
     37.61756
   ],
-  "geometry": {"coordinates":[-122.384337,37.61756],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384337,37.61756]}
 }

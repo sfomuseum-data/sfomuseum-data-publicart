@@ -1,5 +1,5 @@
 {
-  "id": 1477873927,
+  "id": 1729793281,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-05-25",
@@ -10,10 +10,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 21552,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/everywhere-all-once",
-    "geom:area": 3.791676756265138e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.386572,37.618027,-122.386566,37.618033",
-    "geom:latitude": 37.618030000000005,
+    "geom:latitude": 37.61803,
     "geom:longitude": -122.38656900000001,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -60,7 +60,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1523296716,
-    "wof:geomhash": "c6b384fe602cbc7ad310aed1aebeb0d6",
+    "wof:geomhash": "4889970bb1c163e7d2bb67ba999149b8",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -89,7 +89,7 @@
     ],
     "wof:id": 1729793281,
     "wof:label": "Everywhere All At Once",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Everywhere All At Once",
     "wof:parent_id": 1729792699,
     "wof:placetype": "venue",
@@ -106,10 +106,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.386572452,
-    37.618027254000026,
-    -122.38656554800002,
-    37.61803274599998
+    -122.386572,
+    37.618027,
+    -122.386566,
+    37.618033
   ],
-  "geometry": {"coordinates":[[[-122.38656554800002,37.61803274599998],[-122.386572452,37.61803274599998],[-122.386572452,37.618027254000026],[-122.38656554800002,37.618027254000026],[-122.38656554800002,37.61803274599998]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.386566,37.618033],[-122.386572,37.618033],[-122.386572,37.618027],[-122.386566,37.618027],[-122.386566,37.618033]]]}
 }

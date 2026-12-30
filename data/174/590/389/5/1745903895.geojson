@@ -1,5 +1,5 @@
 {
-  "id": 1477873969,
+  "id": 1745903895,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -17,8 +17,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.390246,37.617495,-122.390246,37.617495",
-    "geom:latitude": 37.61749525610196,
-    "geom:longitude": -122.3902463423388,
+    "geom:latitude": 37.617495,
+    "geom:longitude": -122.390246,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "G",
     "millsfield:wayfinding_kind": "ITB",
@@ -84,7 +84,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387349,
-    "wof:geomhash": "dfee39ad40216b0163d9d68566854e66",
+    "wof:geomhash": "5917d5ddbf72d8266043d3095aae5c4a",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903895,
     "wof:label": "Carnwath, Squeak Fly, Flight, Fugit",
-    "wof:lastmodified": 1720821860,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Fly, Flight, Fugit",
     "wof:parent_id": 1763588433,
     "wof:placetype": "venue",
@@ -133,10 +133,10 @@
     ]
   },
   "bbox": [
-    -122.3902463423388,
-    37.61749525610196,
-    -122.3902463423388,
-    37.61749525610196
+    -122.390246,
+    37.617495,
+    -122.390246,
+    37.617495
   ],
-  "geometry": {"coordinates":[-122.3902463423388,37.61749525610196],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.390246,37.617495]}
 }

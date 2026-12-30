@@ -1,5 +1,5 @@
 {
-  "id": 1477873933,
+  "id": 1745903841,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -13,8 +13,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.386128,37.618664,-122.386128,37.618664",
-    "geom:latitude": 37.618664372740575,
-    "geom:longitude": -122.38612768705177,
+    "geom:latitude": 37.618664,
+    "geom:longitude": -122.386128,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "E",
     "millsfield:wayfinding_kind": "T3",
@@ -68,7 +68,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1523296715,
-    "wof:geomhash": "528b36c90faa88b8d432413c0e905d03",
+    "wof:geomhash": "b28fa742bf59d38cb39153f896e06e68",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -97,7 +97,7 @@
     ],
     "wof:id": 1745903841,
     "wof:label": "Forever in the Sky",
-    "wof:lastmodified": 1720821803,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Forever in the Sky",
     "wof:parent_id": 1763588363,
     "wof:placetype": "venue",
@@ -114,10 +114,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38612768705177,
-    37.618664372740575,
-    -122.38612768705177,
-    37.618664372740575
+    -122.386128,
+    37.618664,
+    -122.386128,
+    37.618664
   ],
-  "geometry": {"coordinates":[-122.38612768705177,37.618664372740575],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.386128,37.618664]}
 }

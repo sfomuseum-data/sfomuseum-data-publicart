@@ -1,5 +1,5 @@
 {
-  "id": 1477874045,
+  "id": 1745903911,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -114,7 +114,7 @@
     ],
     "wof:id": 1745903911,
     "wof:label": "Rivera, Gustavo Azul, Azul y Hacer",
-    "wof:lastmodified": 1720821817,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Azul, Azul y Hacer",
     "wof:parent_id": 1763588359,
     "wof:placetype": "venue",
@@ -139,5 +139,5 @@
     -122.385905,
     37.618259
   ],
-  "geometry": {"coordinates":[-122.385905,37.618259],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.385905,37.618259]}
 }

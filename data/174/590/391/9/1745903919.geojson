@@ -1,5 +1,5 @@
 {
-  "id": 1477873947,
+  "id": 1745903919,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -37,7 +37,7 @@
     "sfac:id": "63daabb62278559f8a0643be882c5dff",
     "sfac:location": "",
     "sfac:location_description": "Airport : Terminal 2 : Recomposure Area : Post-security",
-    "sfac:medium": "POWDER-COATED STEEL, COLORED FIBER, COMPUTER-PROGRAMMED \nAIRFLOW \u0026 COLORED LIGHT",
+    "sfac:medium": "POWDER-COATED STEEL, COLORED FIBER, COMPUTER-PROGRAMMED \nAIRFLOW & COLORED LIGHT",
     "sfac:revision": "2-bad2f69638b05fe571d37c3eef70cca7",
     "sfac:source": "San Francisco Arts Commission",
     "sfac:title": "Untitled [T-2 interior]",
@@ -119,7 +119,7 @@
     ],
     "wof:id": 1745903919,
     "wof:label": "Echelman, Janet Every Beating Second ",
-    "wof:lastmodified": 1720821972,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Every Beating Second ",
     "wof:parent_id": 1763588125,
     "wof:placetype": "venue",
@@ -144,5 +144,5 @@
     -122.382907,
     37.61715
   ],
-  "geometry": {"coordinates":[-122.382907,37.61715],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.382907,37.61715]}
 }

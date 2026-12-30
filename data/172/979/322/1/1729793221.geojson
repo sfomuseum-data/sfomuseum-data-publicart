@@ -1,5 +1,5 @@
 {
-  "id": 1477873909,
+  "id": 1729793221,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-05-25",
@@ -10,10 +10,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 21557,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/ocean-voices-ii",
-    "geom:area": 3.79167682672824e-11,
+    "geom:area": 3.600000007401286e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384673,37.618359,-122.384667,37.618365",
-    "geom:latitude": 37.61836199999999,
+    "geom:latitude": 37.618362,
     "geom:longitude": -122.38467,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -60,7 +60,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1523296717,
-    "wof:geomhash": "11cae6cb9b0134d1dcc86b8199d18799",
+    "wof:geomhash": "d092c3927a33567f8cedf55d99be278d",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -89,7 +89,7 @@
     ],
     "wof:id": 1729793221,
     "wof:label": "Ocean Voices II",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Ocean Voices II",
     "wof:parent_id": 1729792551,
     "wof:placetype": "venue",
@@ -106,10 +106,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38467345200002,
-    37.618359253999984,
-    -122.38466654799998,
-    37.618364746
+    -122.384673,
+    37.618359,
+    -122.384667,
+    37.618365
   ],
-  "geometry": {"coordinates":[[[-122.38466654799998,37.618364746],[-122.38467345200002,37.618364746],[-122.38467345200002,37.618359253999984],[-122.38466654799998,37.618359253999984],[-122.38466654799998,37.618364746]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.384667,37.618365],[-122.384673,37.618365],[-122.384673,37.618359],[-122.384667,37.618359],[-122.384667,37.618365]]]}
 }

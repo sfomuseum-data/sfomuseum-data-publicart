@@ -1,5 +1,5 @@
 {
-  "id": 1477873949,
+  "id": 1745903807,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -17,8 +17,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389238,37.613304,-122.389238,37.613304",
-    "geom:latitude": 37.61330386687852,
-    "geom:longitude": -122.38923792506367,
+    "geom:latitude": 37.613304,
+    "geom:longitude": -122.389238,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "A",
     "millsfield:wayfinding_kind": "ITB",
@@ -84,7 +84,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387358,
-    "wof:geomhash": "b4cf59bdb1d667619dd98f5e6c36f554",
+    "wof:geomhash": "04921edbf8973071f51b21098d140ce2",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903807,
     "wof:label": "Frey, Viola World Civilization",
-    "wof:lastmodified": 1720821835,
+    "wof:lastmodified": 1798585423,
     "wof:name": "World Civilization",
     "wof:parent_id": 1763588371,
     "wof:placetype": "venue",
@@ -133,10 +133,10 @@
     ]
   },
   "bbox": [
-    -122.38923792506367,
-    37.61330386687852,
-    -122.38923792506367,
-    37.61330386687852
+    -122.389238,
+    37.613304,
+    -122.389238,
+    37.613304
   ],
-  "geometry": {"coordinates":[-122.38923792506367,37.61330386687852],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389238,37.613304]}
 }

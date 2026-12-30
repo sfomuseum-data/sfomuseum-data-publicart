@@ -1,5 +1,5 @@
 {
-  "id": 1729829271,
+  "id": 1745903741,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -11,8 +11,8 @@
     "flysfo:url": "",
     "geom:area": 0,
     "geom:bbox": "-122.385874,37.611340,-122.385874,37.611340",
-    "geom:latitude": 37.61133952036736,
-    "geom:longitude": -122.3858735148269,
+    "geom:latitude": 37.61134,
+    "geom:longitude": -122.385874,
     "millsfield:wayfinding_detail": "B",
     "millsfield:wayfinding_kind": "HMT1",
     "millsfield:waypoint_id": [
@@ -51,7 +51,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1614046298,
-    "wof:geomhash": "8c6e514865cd77ad79fb1079cdba04b8",
+    "wof:geomhash": "2a32894286111cc6861d42020fe62cbe",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -80,7 +80,7 @@
     ],
     "wof:id": 1745903741,
     "wof:label": "Advice from My 80-Year-Old-Self",
-    "wof:lastmodified": 1720821925,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Advice from My 80-Year-Old-Self",
     "wof:parent_id": 1763588177,
     "wof:placetype": "venue",
@@ -96,10 +96,10 @@
     ]
   },
   "bbox": [
-    -122.3858735148269,
-    37.61133952036736,
-    -122.3858735148269,
-    37.61133952036736
+    -122.385874,
+    37.61134,
+    -122.385874,
+    37.61134
   ],
-  "geometry": {"coordinates":[-122.3858735148269,37.61133952036736],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.385874,37.61134]}
 }

@@ -1,5 +1,5 @@
 {
-  "id": 1360702201,
+  "id": 1745903877,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -110,7 +110,7 @@
     ],
     "wof:id": 1745903877,
     "wof:label": "Adams, Mark Garden in San Andreas Valley",
-    "wof:lastmodified": 1720822014,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Garden in San Andreas Valley",
     "wof:parent_id": 1763588165,
     "wof:placetype": "venue",
@@ -135,5 +135,5 @@
     -122.383312,
     37.617316
   ],
-  "geometry": {"coordinates":[-122.383312,37.617316],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.383312,37.617316]}
 }

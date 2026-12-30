@@ -1,5 +1,5 @@
 {
-  "id": 1477874069,
+  "id": 1729793131,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,10 +14,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 4882,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/metamorphosis",
-    "geom:area": 3.79167682672824e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.383911,37.617526,-122.383905,37.617532",
-    "geom:latitude": 37.61752899999999,
+    "geom:latitude": 37.617529,
     "geom:longitude": -122.38390799999999,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387385,
-    "wof:geomhash": "3bb399509ccef5f5b5b1a3234f521901",
+    "wof:geomhash": "a73dde8ceffc04db3e5ba098ee2d767d",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793131,
     "wof:label": "Smith, Hassel Metamorphosis",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Metamorphosis",
     "wof:parent_id": 1729792433,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.383911452,
-    37.61752625399998,
-    -122.38390454799998,
-    37.617531746
+    -122.383911,
+    37.617526,
+    -122.383905,
+    37.617532
   ],
-  "geometry": {"coordinates":[[[-122.38390454799998,37.617531746],[-122.383911452,37.617531746],[-122.383911452,37.61752625399998],[-122.38390454799998,37.61752625399998],[-122.38390454799998,37.617531746]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.383905,37.617532],[-122.383911,37.617532],[-122.383911,37.617526],[-122.383905,37.617526],[-122.383905,37.617532]]]}
 }

@@ -1,5 +1,5 @@
 {
-  "id": 1477873915,
+  "id": 1745903783,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -94,7 +94,7 @@
     ],
     "wof:id": 1745903783,
     "wof:label": "Mayhew, Richard Seneca",
-    "wof:lastmodified": 1720821876,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Seneca",
     "wof:parent_id": 1763588469,
     "wof:placetype": "venue",
@@ -116,5 +116,5 @@
     -122.389279,
     37.614184
   ],
-  "geometry": {"coordinates":[-122.389279,37.614184],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389279,37.614184]}
 }

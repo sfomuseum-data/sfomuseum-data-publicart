@@ -1,5 +1,5 @@
 {
-  "id": 1477874017,
+  "id": 1745903825,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -103,7 +103,7 @@
     ],
     "wof:id": 1745903825,
     "wof:label": "Sato, Norie Air Over Under",
-    "wof:lastmodified": 1731979523,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Air Over Under",
     "wof:parent_id": 102527513,
     "wof:placetype": "venue",
@@ -126,5 +126,5 @@
     -122.384275,
     37.6172
   ],
-  "geometry": {"coordinates":[-122.384275,37.6172],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384275,37.6172]}
 }

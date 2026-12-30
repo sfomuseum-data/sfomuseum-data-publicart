@@ -1,5 +1,5 @@
 {
-  "id": 1477874003,
+  "id": 1729793147,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,7 +14,7 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3305,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/greeting-totem",
-    "geom:area": 3.791676756265138e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.383895,37.615981,-122.383889,37.615987",
     "geom:latitude": 37.615984,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387368,
-    "wof:geomhash": "5c05d755f492e43cfd56a650204f66b8",
+    "wof:geomhash": "74e3e075d4f9e1b66da9c1465bc44f27",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793147,
     "wof:label": "Katano, Marc Greeting A Totem",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Greeting A Totem",
     "wof:parent_id": 1729792433,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.38389545199999,
-    37.61598125400002,
-    -122.38388854800002,
-    37.615986745999976
+    -122.383895,
+    37.615981,
+    -122.383889,
+    37.615987
   ],
-  "geometry": {"coordinates":[[[-122.38388854800002,37.615986745999976],[-122.38389545199999,37.615986745999976],[-122.38389545199999,37.61598125400002],[-122.38388854800002,37.61598125400002],[-122.38388854800002,37.615986745999976]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.383889,37.615987],[-122.383895,37.615987],[-122.383895,37.615981],[-122.383889,37.615981],[-122.383889,37.615987]]]}
 }

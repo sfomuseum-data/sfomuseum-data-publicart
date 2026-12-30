@@ -1,5 +1,5 @@
 {
-  "id": 1477873929,
+  "id": 1729793165,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-05-25",
@@ -10,10 +10,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 21545,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/strangerhood",
-    "geom:area": 3.79167682672824e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.386228,37.618087,-122.386222,37.618093",
-    "geom:latitude": 37.618089999999995,
+    "geom:latitude": 37.61809,
     "geom:longitude": -122.386225,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -60,7 +60,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1523296716,
-    "wof:geomhash": "57d1ca0789dc750d8af4aecfdcabfd44",
+    "wof:geomhash": "306ebf54f515a049cd79bd0bcd85e890",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -89,7 +89,7 @@
     ],
     "wof:id": 1729793165,
     "wof:label": "Strangerhood",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Strangerhood",
     "wof:parent_id": 1729792577,
     "wof:placetype": "venue",
@@ -106,10 +106,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38622845200001,
-    37.61808725399999,
-    -122.38622154799998,
-    37.618092746
+    -122.386228,
+    37.618087,
+    -122.386222,
+    37.618093
   ],
-  "geometry": {"coordinates":[[[-122.38622154799998,37.618092746],[-122.38622845200001,37.618092746],[-122.38622845200001,37.61808725399999],[-122.38622154799998,37.61808725399999],[-122.38622154799998,37.618092746]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.386222,37.618093],[-122.386228,37.618093],[-122.386228,37.618087],[-122.386222,37.618087],[-122.386222,37.618093]]]}
 }

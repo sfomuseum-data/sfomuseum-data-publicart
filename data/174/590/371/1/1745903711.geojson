@@ -1,5 +1,5 @@
 {
-  "id": 1477873943,
+  "id": 1745903711,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903711,
     "wof:label": "Carpenter, James Four Sculptural Light Reflectors",
-    "wof:lastmodified": 1720821875,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Four Sculptural Light Reflectors",
     "wof:parent_id": 1763588469,
     "wof:placetype": "venue",
@@ -138,5 +138,5 @@
     -122.389448,
     37.615542
   ],
-  "geometry": {"coordinates":[-122.389448,37.615542],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389448,37.615542]}
 }

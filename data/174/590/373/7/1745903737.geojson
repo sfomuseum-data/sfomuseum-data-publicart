@@ -1,5 +1,5 @@
 {
-  "id": 1495165697,
+  "id": 1745903737,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.385507,37.611186,-122.385507,37.611186",
-    "geom:latitude": 37.611186112671746,
-    "geom:longitude": -122.3855071878296,
+    "geom:latitude": 37.611186,
+    "geom:longitude": -122.385507,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "DEP",
     "millsfield:wayfinding_kind": "HMT1",
@@ -61,7 +61,7 @@
     },
     "wof:country": "US",
     "wof:created": 1571259882,
-    "wof:geomhash": "dc4fefbcc59ce5c76a8e95c66f587f39",
+    "wof:geomhash": "e294ca52c97e6f1889396bda2b71cd6e",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -90,7 +90,7 @@
     ],
     "wof:id": 1745903737,
     "wof:label": "Yale Portfolio",
-    "wof:lastmodified": 1720821921,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Yale Portfolio",
     "wof:parent_id": 1763588177,
     "wof:placetype": "venue",
@@ -107,10 +107,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.3855071878296,
-    37.611186112671746,
-    -122.3855071878296,
-    37.611186112671746
+    -122.385507,
+    37.611186,
+    -122.385507,
+    37.611186
   ],
-  "geometry": {"coordinates":[-122.3855071878296,37.611186112671746],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.385507,37.611186]}
 }

@@ -1,5 +1,5 @@
 {
-  "id": 1477873939,
+  "id": 1729793085,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-05-25",
@@ -10,10 +10,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3315,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/san-francisco-bay-area-bird-encounters",
-    "geom:area": 3.791676795509834e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.381122,37.617122,-122.381116,37.617128",
-    "geom:latitude": 37.61712499999999,
+    "geom:latitude": 37.617125,
     "geom:longitude": -122.38111900000001,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -60,7 +60,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1523296712,
-    "wof:geomhash": "2534d628e266bc094cdf62d22fe962cd",
+    "wof:geomhash": "e9ce10d75217fd33d99db1863c9ff131",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -89,7 +89,7 @@
     ],
     "wof:id": 1729793085,
     "wof:label": "Kitundu, Walter Bay Area Bird Encounters",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Bay Area Bird Encounters",
     "wof:parent_id": 1729792391,
     "wof:placetype": "venue",
@@ -106,10 +106,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.381122452,
-    37.61712225399998,
-    -122.38111554800003,
-    37.617127745999994
+    -122.381122,
+    37.617122,
+    -122.381116,
+    37.617128
   ],
-  "geometry": {"coordinates":[[[-122.38111554800003,37.617127745999994],[-122.381122452,37.617127745999994],[-122.381122452,37.61712225399998],[-122.38111554800003,37.61712225399998],[-122.38111554800003,37.617127745999994]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.381116,37.617128],[-122.381122,37.617128],[-122.381122,37.617122],[-122.381116,37.617122],[-122.381116,37.617128]]]}
 }

@@ -1,5 +1,5 @@
 {
-  "id": 1495165709,
+  "id": 1745903751,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384397,37.613065,-122.384397,37.613065",
-    "geom:latitude": 37.613064547529866,
-    "geom:longitude": -122.3843970001197,
+    "geom:latitude": 37.613065,
+    "geom:longitude": -122.384397,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "B",
     "millsfield:wayfinding_kind": "HMT1",
@@ -61,7 +61,7 @@
     },
     "wof:country": "US",
     "wof:created": 1571259884,
-    "wof:geomhash": "f8b90fb5c501e8bfe9a0d20b26f24778",
+    "wof:geomhash": "46a496d0ecab9a8e0a5cef82d46179b6",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -90,7 +90,7 @@
     ],
     "wof:id": 1745903751,
     "wof:label": "Untitled (On Becoming: Billy + Katie 1964 #1-8)",
-    "wof:lastmodified": 1720821919,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Untitled (On Becoming: Billy + Katie 1964 #1-8)",
     "wof:parent_id": 1763588177,
     "wof:placetype": "venue",
@@ -107,10 +107,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.3843970001197,
-    37.613064547529866,
-    -122.3843970001197,
-    37.613064547529866
+    -122.384397,
+    37.613065,
+    -122.384397,
+    37.613065
   ],
-  "geometry": {"coordinates":[-122.3843970001197,37.613064547529866],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384397,37.613065]}
 }

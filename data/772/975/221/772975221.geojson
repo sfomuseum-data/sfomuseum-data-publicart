@@ -12,11 +12,11 @@
     "edtf:inception": "",
     "flysfo:node": 3250,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/wind-portal",
-    "geom:area": 4.744316934670174e-8,
+    "geom:area": 4.74359999991745e-8,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.392183,37.615989,-122.391802,37.616201",
-    "geom:latitude": 37.61609615020807,
-    "geom:longitude": -122.3919959343371,
+    "geom:latitude": 37.616096182519605,
+    "geom:longitude": -122.39199562850999,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -60,7 +60,8 @@
       85922583,
       102087579,
       1159157271,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:concordances": {
@@ -72,7 +73,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387368,
-    "wof:geomhash": "d30f2ebfd086301234eaa774dca28adc",
+    "wof:geomhash": "6d536e8b6f6a19728a23ffb7f773178d",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -82,13 +83,14 @@
         "county_id": 102087579,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "venue_id": 772975221
       }
     ],
     "wof:id": 772975221,
     "wof:label": "Kahn, Ned Wind Portal",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585424,
     "wof:name": "Wind Portal",
     "wof:parent_id": 1159157271,
     "wof:placetype": "venue",
@@ -106,10 +108,10 @@
     ]
   },
   "bbox": [
-    -122.39218343700003,
-    37.61598876199997,
-    -122.39180219600001,
-    37.616200784
+    -122.392183,
+    37.615989,
+    -122.391802,
+    37.616201
   ],
-  "geometry": {"coordinates":[[[-122.39180219600001,37.616075298],[-122.39184688699999,37.616200784],[-122.39218343700003,37.61612217300001],[-122.39214672399999,37.61598876199997],[-122.39180219600001,37.616075298]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.391802,37.616075],[-122.391847,37.616201],[-122.392183,37.616122],[-122.392147,37.615989],[-122.391802,37.616075]]]}
 }

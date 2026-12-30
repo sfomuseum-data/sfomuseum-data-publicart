@@ -1,5 +1,5 @@
 {
-  "id": 1477873999,
+  "id": 1745903747,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903747,
     "wof:label": "Snyder, Dan Welcome North, Welcome South, Welcome East, Welcome West",
-    "wof:lastmodified": 1720821984,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Welcome North, Welcome South, Welcome East, Welcome West",
     "wof:parent_id": 1763588171,
     "wof:placetype": "venue",
@@ -138,5 +138,5 @@
     -122.38364,
     37.61715
   ],
-  "geometry": {"coordinates":[-122.38364,37.61715],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.38364,37.61715]}
 }

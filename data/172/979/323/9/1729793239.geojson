@@ -1,5 +1,5 @@
 {
-  "id": 1477874005,
+  "id": 1729793239,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,7 +14,7 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3286,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/blue-deer",
-    "geom:area": 3.791676787483543e-11,
+    "geom:area": 3.60000000313803e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.391968,37.617985,-122.391962,37.617991",
     "geom:latitude": 37.617988,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387380,
-    "wof:geomhash": "ac8e8eb4542fdeb6fa28b2cc13ad795f",
+    "wof:geomhash": "cb5313196398d955f329b4ab7eb137b4",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793239,
     "wof:label": "Rojas, Claire Blue Deer",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Blue Deer",
     "wof:parent_id": 1729792643,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.39196845200001,
-    37.61798525400002,
-    -122.39196154799998,
-    37.617990745999975
+    -122.391968,
+    37.617985,
+    -122.391962,
+    37.617991
   ],
-  "geometry": {"coordinates":[[[-122.39196154799998,37.617990745999975],[-122.39196845200001,37.617990745999975],[-122.39196845200001,37.61798525400002],[-122.39196154799998,37.61798525400002],[-122.39196154799998,37.617990745999975]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.391962,37.617991],[-122.391968,37.617991],[-122.391968,37.617985],[-122.391962,37.617985],[-122.391962,37.617991]]]}
 }

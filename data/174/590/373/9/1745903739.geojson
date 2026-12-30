@@ -1,5 +1,5 @@
 {
-  "id": 1477874065,
+  "id": 1745903739,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903739,
     "wof:label": "Saunders, Raymond Letter's Missing",
-    "wof:lastmodified": 1720821816,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Letter's Missing",
     "wof:parent_id": 1763588359,
     "wof:placetype": "venue",
@@ -138,5 +138,5 @@
     -122.385192,
     37.617995
   ],
-  "geometry": {"coordinates":[-122.385192,37.617995],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.385192,37.617995]}
 }

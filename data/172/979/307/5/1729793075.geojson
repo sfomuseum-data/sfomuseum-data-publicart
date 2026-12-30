@@ -1,5 +1,5 @@
 {
-  "id": 1495165651,
+  "id": 1729793075,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-05-25",
@@ -9,7 +9,7 @@
     "edtf:cessation": "2021-05-25",
     "edtf:inception": "2020-~05",
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/time-turn-and-light",
-    "geom:area": 3.791676787483543e-11,
+    "geom:area": 3.60000000313803e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.391362,37.617850,-122.391356,37.617856",
     "geom:latitude": 37.617853,
@@ -53,7 +53,7 @@
     },
     "wof:country": "US",
     "wof:created": 1571259875,
-    "wof:geomhash": "c5634f88994b354583896bd007ea3019",
+    "wof:geomhash": "e9756e5d5b54598897578e9f6b126a9a",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -82,7 +82,7 @@
     ],
     "wof:id": 1729793075,
     "wof:label": "Time",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Time",
     "wof:parent_id": 1729792643,
     "wof:placetype": "venue",
@@ -99,10 +99,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.39136245200001,
-    37.61785025400002,
-    -122.39135554799998,
-    37.617855745999975
+    -122.391362,
+    37.61785,
+    -122.391356,
+    37.617856
   ],
-  "geometry": {"coordinates":[[[-122.39135554799998,37.617855745999975],[-122.39136245200001,37.617855745999975],[-122.39136245200001,37.61785025400002],[-122.39135554799998,37.61785025400002],[-122.39135554799998,37.617855745999975]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.391356,37.617856],[-122.391362,37.617856],[-122.391362,37.61785],[-122.391356,37.61785],[-122.391356,37.617856]]]}
 }

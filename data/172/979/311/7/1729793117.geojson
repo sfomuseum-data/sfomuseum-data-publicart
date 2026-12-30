@@ -1,5 +1,5 @@
 {
-  "id": 1477873925,
+  "id": 1729793117,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-05-25",
@@ -10,11 +10,11 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 5269,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/spirogyrate",
-    "geom:area": 3.792226020921617e-11,
+    "geom:area": 3.500000006485152e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384201,37.618946,-122.384194,37.618951",
-    "geom:latitude": 37.618948332,
-    "geom:longitude": -122.38419750649999,
+    "geom:latitude": 37.6189485,
+    "geom:longitude": -122.3841975,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -57,7 +57,7 @@
     },
     "wof:country": "US",
     "wof:created": 1523296716,
-    "wof:geomhash": "774e056fe9c1bac605ca2e077206f5bf",
+    "wof:geomhash": "b94c3ff5313de4c1c7a2998d8ff338a9",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -86,7 +86,7 @@
     ],
     "wof:id": 1729793117,
     "wof:label": "Spirogyrate",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Spirogyrate",
     "wof:parent_id": 1729792551,
     "wof:placetype": "venue",
@@ -103,10 +103,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.384200959,
-    37.618945585999995,
-    -122.38419405399998,
-    37.61895107800001
+    -122.384201,
+    37.618946,
+    -122.384194,
+    37.618951
   ],
-  "geometry": {"coordinates":[[[-122.38419405399998,37.61895107800001],[-122.384200959,37.61895107800001],[-122.384200959,37.618945585999995],[-122.38419405399998,37.618945585999995],[-122.38419405399998,37.61895107800001]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.384194,37.618951],[-122.384201,37.618951],[-122.384201,37.618946],[-122.384194,37.618946],[-122.384194,37.618951]]]}
 }

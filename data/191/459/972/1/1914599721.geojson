@@ -1,5 +1,5 @@
 {
-  "id": 1745903859,
+  "id": 1914599721,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -81,7 +81,7 @@
     ],
     "wof:id": 1914599721,
     "wof:label": "The Color of Horizons (2021-11-09)",
-    "wof:lastmodified": 1721773190,
+    "wof:lastmodified": 1798585423,
     "wof:name": "The Color of Horizons",
     "wof:parent_id": 1763588261,
     "wof:placetype": "venue",
@@ -102,5 +102,5 @@
     -122.387011,
     37.614708
   ],
-  "geometry": {"coordinates":[-122.387011,37.614708],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.387011,37.614708]}
 }

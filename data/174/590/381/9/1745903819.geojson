@@ -1,5 +1,5 @@
 {
-  "id": 1477873925,
+  "id": 1745903819,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -13,8 +13,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384315,37.618816,-122.384315,37.618816",
-    "geom:latitude": 37.6188155060176,
-    "geom:longitude": -122.38431483648665,
+    "geom:latitude": 37.618816,
+    "geom:longitude": -122.384315,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "E",
     "millsfield:wayfinding_kind": "T3",
@@ -65,7 +65,7 @@
     },
     "wof:country": "US",
     "wof:created": 1523296716,
-    "wof:geomhash": "bc86a1a2f1ea326753a3ec5fa53abd37",
+    "wof:geomhash": "7e759ff39179fe373fc15c02cf142f86",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -94,7 +94,7 @@
     ],
     "wof:id": 1745903819,
     "wof:label": "Spirogyrate",
-    "wof:lastmodified": 1720821800,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Spirogyrate",
     "wof:parent_id": 1763588335,
     "wof:placetype": "venue",
@@ -111,10 +111,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38431483648665,
-    37.6188155060176,
-    -122.38431483648665,
-    37.6188155060176
+    -122.384315,
+    37.618816,
+    -122.384315,
+    37.618816
   ],
-  "geometry": {"coordinates":[-122.38431483648665,37.6188155060176],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384315,37.618816]}
 }

@@ -1,5 +1,5 @@
 {
-  "id": 1477873977,
+  "id": 1745903915,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -110,7 +110,7 @@
     ],
     "wof:id": 1745903915,
     "wof:label": "Dixon, Willard Above Bolinas",
-    "wof:lastmodified": 1720822017,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Above Bolinas",
     "wof:parent_id": 1763588165,
     "wof:placetype": "venue",
@@ -135,5 +135,5 @@
     -122.383773,
     37.616351
   ],
-  "geometry": {"coordinates":[-122.383773,37.616351],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.383773,37.616351]}
 }

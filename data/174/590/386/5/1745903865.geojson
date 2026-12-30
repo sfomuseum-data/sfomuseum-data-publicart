@@ -1,5 +1,5 @@
 {
-  "id": 1477873919,
+  "id": 1745903865,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -94,7 +94,7 @@
     ],
     "wof:id": 1745903865,
     "wof:label": "Riven/River",
-    "wof:lastmodified": 1720821971,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Riven/River",
     "wof:parent_id": 1763588125,
     "wof:placetype": "venue",
@@ -116,5 +116,5 @@
     -122.383784,
     37.615587
   ],
-  "geometry": {"coordinates":[-122.383784,37.615587],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.383784,37.615587]}
 }

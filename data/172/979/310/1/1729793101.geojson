@@ -1,5 +1,5 @@
 {
-  "id": 1477873913,
+  "id": 1729793101,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-05-25",
@@ -10,7 +10,7 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 21556,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/storm-stars-and-stripes",
-    "geom:area": 3.791676756265138e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384823,37.618074,-122.384817,37.618080",
     "geom:latitude": 37.618077,
@@ -60,7 +60,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1523296723,
-    "wof:geomhash": "62330b0c93454bf9d9a7d20bb76fd164",
+    "wof:geomhash": "aa1fff5b4d472e80080a744ba23e612a",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -89,7 +89,7 @@
     ],
     "wof:id": 1729793101,
     "wof:label": "Simpson, David Storm, Stars, and Stripes",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Storm, Stars, and Stripes",
     "wof:parent_id": 1729792689,
     "wof:placetype": "venue",
@@ -106,10 +106,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38482345199998,
-    37.61807425400002,
-    -122.384816548,
-    37.61807974599998
+    -122.384823,
+    37.618074,
+    -122.384817,
+    37.61808
   ],
-  "geometry": {"coordinates":[[[-122.384816548,37.61807974599998],[-122.38482345199998,37.61807974599998],[-122.38482345199998,37.61807425400002],[-122.384816548,37.61807425400002],[-122.384816548,37.61807974599998]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.384817,37.61808],[-122.384823,37.61808],[-122.384823,37.618074],[-122.384817,37.618074],[-122.384817,37.61808]]]}
 }

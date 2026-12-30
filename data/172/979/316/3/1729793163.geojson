@@ -1,5 +1,5 @@
 {
-  "id": 1477873983,
+  "id": 1729793163,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,11 +14,11 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3337,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/two-wings-wall-and-person",
-    "geom:area": 4.575140626042482e-10,
+    "geom:area": 4.450000001581532e-10,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.387714,37.617435,-122.387659,37.617503",
-    "geom:latitude": 37.61746785402991,
-    "geom:longitude": -122.38768688392351,
+    "geom:latitude": 37.61746791985019,
+    "geom:longitude": -122.38768658801499,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387337,
-    "wof:geomhash": "7b611fbe8b1d83ea9e644d06057b8533",
+    "wof:geomhash": "dc156819b8f22ddc453bcbed25f4ef2e",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793163,
     "wof:label": "Acconci, Vito Two Wings for Wall and Person",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Two Wings for Wall and Person",
     "wof:parent_id": 1729792699,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.387714233,
-    37.61743474000002,
-    -122.38765900599998,
-    37.61750311399999
+    -122.387714,
+    37.617435,
+    -122.387659,
+    37.617503
   ],
-  "geometry": {"coordinates":[[[-122.387713367,37.61743801799997],[-122.387714233,37.61743709000001],[-122.38770832799997,37.61743474000002],[-122.38765900599998,37.61750026300001],[-122.38766319400003,37.61750311399999],[-122.387713367,37.61743801799997]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.387713,37.617438],[-122.387714,37.617437],[-122.387708,37.617435],[-122.387659,37.6175],[-122.387663,37.617503],[-122.387713,37.617438]]]}
 }

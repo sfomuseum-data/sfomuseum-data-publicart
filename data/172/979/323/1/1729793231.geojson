@@ -1,5 +1,5 @@
 {
-  "id": 1477874065,
+  "id": 1729793231,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,7 +14,7 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 21555,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/letters-missing-0",
-    "geom:area": 3.791676756265138e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.385252,37.618231,-122.385246,37.618237",
     "geom:latitude": 37.618234,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387382,
-    "wof:geomhash": "5b3e5a31ffa2a7824188f5b1e6ee7826",
+    "wof:geomhash": "774a34dff78978a397442f64db07d694",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793231,
     "wof:label": "Saunders, Raymond Letter's Missing",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Letter's Missing",
     "wof:parent_id": 1729792689,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.38525245199997,
-    37.61823125400002,
-    -122.385245548,
-    37.61823674599998
+    -122.385252,
+    37.618231,
+    -122.385246,
+    37.618237
   ],
-  "geometry": {"coordinates":[[[-122.385245548,37.61823674599998],[-122.38525245199997,37.61823674599998],[-122.38525245199997,37.61823125400002],[-122.385245548,37.61823125400002],[-122.385245548,37.61823674599998]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.385246,37.618237],[-122.385252,37.618237],[-122.385252,37.618231],[-122.385246,37.618231],[-122.385246,37.618237]]]}
 }

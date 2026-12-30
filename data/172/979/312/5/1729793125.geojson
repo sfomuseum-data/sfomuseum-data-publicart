@@ -1,5 +1,5 @@
 {
-  "id": 1477873963,
+  "id": 1729793125,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,11 +14,11 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 21817,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/light-beams-sky-transfer-corridor",
-    "geom:area": 3.791676795509834e-11,
+    "geom:area": 3.600000007401286e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.388900,37.615656,-122.388894,37.615662",
-    "geom:latitude": 37.615658999999994,
-    "geom:longitude": -122.38889699999999,
+    "geom:latitude": 37.615659,
+    "geom:longitude": -122.388897,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -77,7 +77,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387337,
-    "wof:geomhash": "b713776b7937b0a0cf5c03cd91b7e2fc",
+    "wof:geomhash": "157dd86af5ad1dd7c7b95276514ed3e8",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -106,7 +106,7 @@
     ],
     "wof:id": 1729793125,
     "wof:label": "Acconci, Vito Light Beams for the Sky of A Transfer Corridor",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Light Beams for the Sky of A Transfer Corridor",
     "wof:parent_id": 1729792679,
     "wof:placetype": "venue",
@@ -126,10 +126,10 @@
     ]
   },
   "bbox": [
-    -122.38890045199997,
-    37.61565625399999,
-    -122.388893548,
-    37.615661746
+    -122.3889,
+    37.615656,
+    -122.388894,
+    37.615662
   ],
-  "geometry": {"coordinates":[[[-122.388893548,37.615661746],[-122.38890045199997,37.615661746],[-122.38890045199997,37.61565625399999],[-122.388893548,37.61565625399999],[-122.388893548,37.615661746]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.388894,37.615662],[-122.3889,37.615662],[-122.3889,37.615656],[-122.388894,37.615656],[-122.388894,37.615662]]]}
 }

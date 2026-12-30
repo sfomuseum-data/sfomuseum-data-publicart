@@ -1,5 +1,5 @@
 {
-  "id": 1477874013,
+  "id": 1729793199,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -101,7 +101,7 @@
     ],
     "wof:id": 1729793199,
     "wof:label": "Kahn, Ned Wind Portal",
-    "wof:lastmodified": 1721681651,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Wind Portal",
     "wof:parent_id": 102527513,
     "wof:placetype": "venue",
@@ -124,5 +124,5 @@
     -122.391996,
     37.616096
   ],
-  "geometry": {"coordinates":[-122.391996,37.616096],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.391996,37.616096]}
 }

@@ -1,5 +1,5 @@
 {
-  "id": 1477874047,
+  "id": 1745903801,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -18,8 +18,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384753,37.618501,-122.384753,37.618501",
-    "geom:latitude": 37.61850133360031,
-    "geom:longitude": -122.38475293857243,
+    "geom:latitude": 37.618501,
+    "geom:longitude": -122.384753,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "E",
     "millsfield:wayfinding_kind": "T3",
@@ -85,7 +85,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387388,
-    "wof:geomhash": "cade890b073a4986cdab46374cef6da7",
+    "wof:geomhash": "ef0a9cb2445c363b3ba060ec0ba7bfd8",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -114,7 +114,7 @@
     ],
     "wof:id": 1745903801,
     "wof:label": "Thiebaud, Wayne 18th Street Downgrade",
-    "wof:lastmodified": 1720821798,
+    "wof:lastmodified": 1798585423,
     "wof:name": "18th Street Downgrade",
     "wof:parent_id": 1763588335,
     "wof:placetype": "venue",
@@ -134,10 +134,10 @@
     ]
   },
   "bbox": [
-    -122.38475293857243,
-    37.61850133360031,
-    -122.38475293857243,
-    37.61850133360031
+    -122.384753,
+    37.618501,
+    -122.384753,
+    37.618501
   ],
-  "geometry": {"coordinates":[-122.38475293857243,37.61850133360031],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384753,37.618501]}
 }

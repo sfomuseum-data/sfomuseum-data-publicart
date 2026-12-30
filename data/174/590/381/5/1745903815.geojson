@@ -1,5 +1,5 @@
 {
-  "id": 1477874071,
+  "id": 1745903815,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -17,8 +17,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389245,37.620663,-122.389245,37.620663",
-    "geom:latitude": 37.62066278935653,
-    "geom:longitude": -122.38924472044674,
+    "geom:latitude": 37.620663,
+    "geom:longitude": -122.389245,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "F",
     "millsfield:wayfinding_kind": "T3",
@@ -84,7 +84,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387392,
-    "wof:geomhash": "def7729a1b946e0064fffce71d0c0b40",
+    "wof:geomhash": "1cd7d01ca5e7b697d4ca27bce38e5203",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903815,
     "wof:label": "Wiley, William Void",
-    "wof:lastmodified": 1720821785,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Void",
     "wof:parent_id": 1763588271,
     "wof:placetype": "venue",
@@ -133,10 +133,10 @@
     ]
   },
   "bbox": [
-    -122.38924472044674,
-    37.62066278935653,
-    -122.38924472044674,
-    37.62066278935653
+    -122.389245,
+    37.620663,
+    -122.389245,
+    37.620663
   ],
-  "geometry": {"coordinates":[-122.38924472044674,37.62066278935653],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389245,37.620663]}
 }

@@ -1,5 +1,5 @@
 {
-  "id": 1477873965,
+  "id": 1745903809,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -17,8 +17,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.384666,37.618662,-122.384666,37.618662",
-    "geom:latitude": 37.61866223568855,
-    "geom:longitude": -122.38466576491787,
+    "geom:latitude": 37.618662,
+    "geom:longitude": -122.384666,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "E",
     "millsfield:wayfinding_kind": "T3",
@@ -84,7 +84,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387353,
-    "wof:geomhash": "6dba64a193760cc9e5c0cec894042db8",
+    "wof:geomhash": "13125020237832407cc32078c468ebe6",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -113,7 +113,7 @@
     ],
     "wof:id": 1745903809,
     "wof:label": "De Feo, Jay Loop Series #4: Masquerade in Black",
-    "wof:lastmodified": 1720821799,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Loop Series #4: Masquerade in Black",
     "wof:parent_id": 1763588335,
     "wof:placetype": "venue",
@@ -133,10 +133,10 @@
     ]
   },
   "bbox": [
-    -122.38466576491787,
-    37.61866223568855,
-    -122.38466576491787,
-    37.61866223568855
+    -122.384666,
+    37.618662,
+    -122.384666,
+    37.618662
   ],
-  "geometry": {"coordinates":[-122.38466576491787,37.61866223568855],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.384666,37.618662]}
 }

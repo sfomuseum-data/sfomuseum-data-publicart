@@ -1,5 +1,5 @@
 {
-  "id": 1477874031,
+  "id": 1729793177,
   "type": "Feature",
   "properties": {
     "addr:full": "",
@@ -14,10 +14,10 @@
     "edtf:inception": "2020-~05",
     "flysfo:node": 3334,
     "flysfo:url": "https://www.sfomuseum.org/public-art/public-collection/billboard-series",
-    "geom:area": 3.792775175858929e-11,
+    "geom:area": 3.599999998874773e-11,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.388321,37.620237,-122.388315,37.620243",
-    "geom:latitude": 37.620239999999995,
+    "geom:latitude": 37.62024,
     "geom:longitude": -122.388318,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
@@ -76,7 +76,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1462387373,
-    "wof:geomhash": "790a1cfe96d6b408c5f59dfff2837dbe",
+    "wof:geomhash": "ad9d590a62b62bba7eec8288d6724b79",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -105,7 +105,7 @@
     ],
     "wof:id": 1729793177,
     "wof:label": "O’Banion, Nance Billboard Series",
-    "wof:lastmodified": 1716596277,
+    "wof:lastmodified": 1798585423,
     "wof:name": "Billboard Series",
     "wof:parent_id": 1729792489,
     "wof:placetype": "venue",
@@ -125,10 +125,10 @@
     ]
   },
   "bbox": [
-    -122.388321453,
-    37.62023725400002,
-    -122.388314547,
-    37.620242745999974
+    -122.388321,
+    37.620237,
+    -122.388315,
+    37.620243
   ],
-  "geometry": {"coordinates":[[[-122.388314547,37.620242745999974],[-122.388321453,37.620242745999974],[-122.388321453,37.62023725400002],[-122.388314547,37.62023725400002],[-122.388314547,37.620242745999974]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.388315,37.620243],[-122.388321,37.620243],[-122.388321,37.620237],[-122.388315,37.620237],[-122.388315,37.620243]]]}
 }
